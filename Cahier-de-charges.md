@@ -6,7 +6,7 @@
 * **_Patrick Tchoupe_**
 * **_Martin Perdaens_**
 * **_Bilel Bouquoyoue_**
-* **_Sebastien Fantuzzi_**
+* **_Sébastien Fantuzzi_**
 * **_Florian Degives_**
 
 ### <u>Description générale du projet</u>
