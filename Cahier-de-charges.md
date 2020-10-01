@@ -81,6 +81,8 @@ Description :
 
 **US4** - <u>**Je souhaite pouvoir aider les gens dans le besoin.**</u>
 
+rédigé par : Bouquoyoue Bilel
+
 Description
 
     Je souhaite pouvoir poster mon offre de service dans un catalogue afin que l’on puisse me contacter.
