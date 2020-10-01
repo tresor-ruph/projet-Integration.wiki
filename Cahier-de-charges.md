@@ -19,7 +19,7 @@ Une plateforme permettant de mettre ceux-ci en contact avec d'autres personnes p
 
 Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non exhaustive ) :
      
-* Application mobile / web 
+* Application mobile
 * Base de données
 * Service de VOIP et service mail
 * Service de géolocalisation.
