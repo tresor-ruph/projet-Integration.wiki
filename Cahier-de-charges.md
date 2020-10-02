@@ -45,7 +45,21 @@ Critère de validation :
     Cette user story est considérée comme terminée si l’utilisateur parvient à trouver une offre de service.
 
 
-**US2** - <u>**Avoir un salon de discussion afin de pouvoir discuter avec d’autres utilisateurs soit pour demander un service ou rendre un service.**</u>
+**US3** - <u>**Avoir la possibilité de prévenir la personne de ma présence par email et notification**</u>
+
+rédigé par : Perdaens Martin
+
+Description :
+
+    En tant que personnes rendant un service, j’aimerais pouvoir envoyer une notification pour avertir la personne demandant de l’aide afin de signaler ma présence.
+    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui me m’aide est présente ou à fini.
+    En tant que personnes rendant un service, j’aimerais pouvoir envoyer un email pour avertir la personne demandant de l’aide afin de signaler ma présence.
+    En tant que personnes rendant un service, j’aimerais pouvoir envoyer des notifications avec un texte personnaliser.
+    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j’envoie une notification et un email.
+    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j'envoie une notification pour l’avertir de ma présence.
+
+
+**US3** - <u>**Avoir un salon de discussion afin de pouvoir discuter avec d’autres utilisateurs soit pour demander un service ou rendre un service.**</u>
 
 rédigé par : Tekadam Tresor
 
@@ -63,21 +77,6 @@ Critère de validation :
         - L’utilisateur peut supprimer un message du salon de discussion.
 
 
-
-
-
-**US3** - <u>**Avoir la possibilité de prévenir la personne de ma présence par email et notification**</u>
-
-rédigé par : Perdaens Martin
-
-Description :
-
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer une notification pour avertir la personne demandant de l’aide afin de signaler ma présence.
-    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui me m’aide est présente ou à fini.
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer un email pour avertir la personne demandant de l’aide afin de signaler ma présence.
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer des notifications avec un texte personnaliser.
-    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j’envoie une notification et un email.
-    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j'envoie une notification pour l’avertir de ma présence.
 
 **US4** - <u>**Je souhaite pouvoir aider les gens dans le besoin.**</u>
 
