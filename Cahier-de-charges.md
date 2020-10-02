@@ -28,74 +28,7 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 
 En tant qu'utilisateur j’aimerais pouvoir :<br>
 
-**US1** - <u>**Avoir accès à une liste de personnes proposant des services quelconques pour pouvoir sélectionner une offre correspondant au profil que je recherche.**</u>
-
-Description
-
-    Une interface dans laquelle s’ajoute des offres de services quelconques proposés par des personnes bénévoles fournissant leurs disponibilités sera disponible pour les personnes ayant besoin d’un service. 
-
-    Ces services peuvent être de tout type : besoin de quelqu’un pour aller faire ses courses, pour aller nettoyer son linge aux endroits prévus, aller chercher des médicaments à la pharmacie, etc.
-
-    Ces services sont basés sur le bénévolat, mais ils peuvent être rémunérés si les clients en ressentent le besoin, mais seulement en dehors de la plateforme, aucun échange d’argent ne se fera sur notre application.
-    
-    Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais peut facilement se reporter dans d’autres situations comme par exemple des personnes âgées ayant des difficultés physique/mentales, ou encore des personnes plus isolées.
-
-Critère de validation :
-
-    Cette user story est considérée comme terminée si l’utilisateur parvient à trouver une offre de service.
-
-
-**US3** - <u>**Avoir la possibilité de prévenir la personne de ma présence par email et notification**</u>
-
-rédigé par : Perdaens Martin
-
-Description :
-
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer une notification pour avertir la personne demandant de l’aide afin de signaler ma présence.
-    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui me m’aide est présente ou à fini.
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer un email pour avertir la personne demandant de l’aide afin de signaler ma présence.
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer des notifications avec un texte personnaliser.
-    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j’envoie une notification et un email.
-    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j'envoie une notification pour l’avertir de ma présence.
-
-
-**US3** - <u>**Avoir un salon de discussion afin de pouvoir discuter avec d’autres utilisateurs soit pour demander un service ou rendre un service.**</u>
-
-rédigé par : Tekadam Tresor
-
-Description 
-
-    A travers un button “discussion” ce trouvant sur le profile de la personne à contacter(user story 1 ) l’utilisateur devrait pouvoir accéder à un salon de discussion  permettant d'échanger par message avec celui ci. Il faudrait aussis stocker l’historique des messages soit dans une base de données ou une plateforme en ligne et lors d’une nouvelles discussion les 20 dernier message doivent de la discussion doivent être affiché.
-    L’utilisateur devra avoir la possibilité d’envoyer des images dans la discussion.
-    L’utilisateur devra pouvoir supprimer un message du salon de discussion mais alors un “message supprimé devra se trouver à la place de ce message”.
-
-Critère de validation :
-
-    Cette user story est considéré comme terminé si :
-
-        - l'utilisateur peut envoyer un message et des images à la personne voulue.
-        - L’utilisateur peut supprimer un message du salon de discussion.
-
-
-
-**US4** - <u>**Je souhaite pouvoir aider les gens dans le besoin.**</u>
-
-rédigé par : Bouquoyoue Bilel
-
-Description
-
-    Je souhaite pouvoir poster mon offre de service dans un catalogue afin que l’on puisse me contacter.
-    Un catalogue qui répertorie de manière à pouvoir choisir, de voir des personnes demandant des services ou offrant de l’aide.
-
-**US5** - <u>**Communiquer avec mon correspondant(demandeur de service, offreur de service, famille) soit par appels vidéo ou audio.**</u>
-
-rédigé par : joachim sanglier
-
-Description :
-
-    Si l’appel n'aboutit pas (le correspondant n’est pas en ligne) j’aimerais pouvoir laisser un voicemail et de pouvoir consulter à mon tour les voicemails laisse par d’autres utilisateurs.
-
-**US6** - <u>**Créer un compte en utilisant mes informations personnelles.**</u> 
+**US1** - <u>**Créer un compte en utilisant mes informations personnelles.**</u> 
 
 rédigé par : Fantuzzi Sébastien
 
@@ -119,7 +52,66 @@ Description :
 
     -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, les zones de textes sont réinitialisées et le contenu est envoyé en base de données. Si une zone de textes est remplie incorrectement, un message adéquat s’affiche en rouge juste au-dessus de la zone de texte concernée.
 
-**US7** - <u>**Proposer ou demander de l’aide à des personnes se trouvant dans la même localité que moi.**</u>
+**US2** - <u>**Avoir accès à une liste de personnes proposant des services quelconques pour pouvoir sélectionner une offre correspondant au profil que je recherche.**</u>
+
+Rédigé par : Degives Florian
+
+Description
+
+    Une interface dans laquelle s’ajoute des offres de services quelconques proposés par des personnes bénévoles fournissant leurs disponibilités sera disponible pour les personnes ayant besoin d’un service. 
+
+    Ces services peuvent être de tout type : besoin de quelqu’un pour aller faire ses courses, pour aller nettoyer son linge aux endroits prévus, aller chercher des médicaments à la pharmacie, etc.
+
+    Ces services sont basés sur le bénévolat, mais ils peuvent être rémunérés si les clients en ressentent le besoin, mais seulement en dehors de la plateforme, aucun échange d’argent ne se fera sur notre application.
+    
+    Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais peut facilement se reporter dans d’autres situations comme par exemple des personnes âgées ayant des difficultés physique/mentales, ou encore des personnes plus isolées.
+
+Critère de validation :
+
+    Cette user story est considérée comme terminée si l’utilisateur parvient à trouver une offre de service.
+
+**US3** - <u>**Je souhaite pouvoir offrir mes services aux gens dans le besoin afin des les aider à accomplir ce qu'ils ne peuvent pas faire.**</u>
+
+rédigé par : Bouquoyoue Bilel
+
+Description
+
+    Je souhaite pouvoir poster mon offre de service dans un catalogue afin que l’on puisse me contacter.
+    Un catalogue qui répertorie de manière à pouvoir choisir, de voir des personnes demandant des services ou offrant de l’aide.
+
+
+
+**US4** - <u>**Avoir un salon de discussion afin de pouvoir discuter avec d’autres utilisateurs soit pour demander un service ou rendre un service.**</u>
+
+rédigé par : Tekadam Tresor
+
+Description 
+
+    A travers un button “discussion” ce trouvant sur le profile de la personne à contacter(user story 1 ) l’utilisateur devrait pouvoir accéder à un salon de discussion  permettant d'échanger par message avec celui ci. Il faudrait aussi stocker l’historique des messages soit dans une base de données ou une plateforme en ligne et lors d’une nouvelles discussion les 20 dernier message doivent de la discussion doivent être affiché.
+    L’utilisateur devra avoir la possibilité d’envoyer des images dans la discussion.
+    L’utilisateur devra pouvoir supprimer un message du salon de discussion mais alors un “message supprimé devra se trouver à la place de ce message”.
+
+Critère de validation :
+
+    Cette user story est considéré comme terminé si :
+
+        - l'utilisateur peut envoyer un message et des images à la personne voulue.
+        - L’utilisateur peut supprimer un message du salon de discussion.
+
+**US5** - <u>**Avoir la possibilité de prévenir la personne de ma présence par email et notification**</u>
+
+rédigé par : Perdaens Martin
+
+Description :
+
+    En tant que personnes rendant un service, j’aimerais pouvoir envoyer une notification pour avertir la personne demandant de l’aide afin de signaler ma présence.
+    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui me m’aide est présente ou à fini.
+    En tant que personnes rendant un service, j’aimerais pouvoir envoyer un email pour avertir la personne demandant de l’aide afin de signaler ma présence.
+    En tant que personnes rendant un service, j’aimerais pouvoir envoyer des notifications avec un texte personnaliser.
+    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j’envoie une notification et un email.
+    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j'envoie une notification pour l’avertir de ma présence.
+
+**US6** - <u>**Proposer ou demander de l’aide à des personnes se trouvant dans la même localité que moi.**</u>
 
 rédigé par Patrick Tchoupe.
 
@@ -130,6 +122,18 @@ Description :
 Critère de validation :
 
     Cette user story sera considérée comme terminée lorsque l’utilisateur verra les demandes/offres d’aide sur une carte à partir du code postal de sa localité.
+
+
+
+**US7** - <u>**Communiquer avec mon correspondant(demandeur de service, offreur de service, famille) soit par appels vidéo ou audio.**</u>
+
+rédigé par : joachim sanglier
+
+Description :
+
+    Si l’appel n'aboutit pas (le correspondant n’est pas en ligne) j’aimerais pouvoir laisser un voicemail et de pouvoir consulter à mon tour les voicemails laisse par d’autres utilisateurs.
+
+
 
 ### <u>Contraintes du projet</u>
 
