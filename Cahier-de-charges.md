@@ -30,6 +30,9 @@ En tant qu'utilisateur j’aimerais pouvoir :<br>
 
 US1-Inscription d’un utilisateur
 
+En tant qu'utilisateur confiné, 
+Je souhaite pouvoir déposer une demande se service sur la plate-forme Help-Recover
+Afin de recevoir une aide et  respecter ma quarantaine 
 rédigé par Fantuzzi Sébastien
 
 >Description :<br>
