@@ -77,10 +77,14 @@ US4-Avoir accès aux demandes des autres afin de voir si je peux les réaliser
 rédigé par Bouquoyoue Bilel
 
 >Description :<br>
-    {Mettre ta description ici}
+    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles autour de moi afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Je dois pouvoir décider d'afficher les demandes de services en fonction de leur géolocalisation ( exemple : afficher seulement les demandes à 5km de moi). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur et un bouton lien vers son profil.
 
 >Critère de validation:<br>
-    {mettre les critères de validation pour ta US ici}
+    Cette user story est considéré comme terminé si :<br>
+       - L'utilisateur peut utiliser un catalogue regroupant les demandes
+       - L'utilisateur peut trier les demandes selon leur type
+       - L'utilisateur peut trier les demandes selon leur géolocalisation
+       - L'utilisateur peut se redirigé vers le profil d'un demandeur
 
 US5-Discuter avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin
 
