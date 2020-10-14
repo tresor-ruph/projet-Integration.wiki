@@ -28,11 +28,8 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 
 En tant qu'utilisateur j’aimerais pouvoir :<br>
 
-US1-Inscription d’un utilisateur
+US1-M'inscrire sur la plateforme afin de pouvoir m'y connecter 
 
-En tant qu'utilisateur confiné, <br>
-Je souhaite pouvoir déposer une demande se service sur la plate-forme Help-Recover<br>
-Afin de recevoir une aide et  respecter ma quarantaine 
 rédigé par Fantuzzi Sébastien
 
 >Description :<br>
@@ -49,7 +46,7 @@ rédigé par Fantuzzi Sébastien
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
 
-US2-Connexion d’un utilisateur
+US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
 rédigé par Joachim et Sébastien
 
@@ -59,7 +56,7 @@ rédigé par Joachim et Sébastien
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
 
-US3-Saisir une demande de service
+US3-Saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide.
 
 rédigé par Degives Florian
 
@@ -72,7 +69,7 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 >Critère de validation:<br>
     Cette user story est considérée comme terminée si l’utilisateur parvient à trouver une offre de service.
 
-US4-Avoir accès aux demandes des autres afin de voir si je peux les réaliser
+US4-Avoir accès aux demandes d'aide des autres afin de voir si je peux les réaliser
 
 rédigé par Bouquoyoue Bilel
 
@@ -131,7 +128,7 @@ US8-Discuter par appel audio
 rédigé par joachim sanglier
 
 >Description :<br>
-     Si l’appel n'aboutit pas (le correspondant n’est pas en ligne) j’aimerais pouvoir laisser un voicemail et de pouvoir consulter à mon tour les Voice mails laisse par d’autres utilisateurs.
+     Si l’appel n'aboutit pas (le correspondant n’est pas en ligne) j’aimerais pouvoir laisser un Voice mail et de pouvoir consulter à mon tour les Voice mails laisse par d’autres utilisateurs.
 
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
