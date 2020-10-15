@@ -1,5 +1,23 @@
 ## Front-end
 
+React Native<br>
+
+Notre choix s'est porté sur React Native pour le front end de notre plateforme pour des raisons suivantes:<br>
+* Familiarité avec la librairie web React et Javascript
+*  Gain de temps avec le développement d'une application multiplateforme(OS/Android).
+* 
 
 
-## Backend
+
+
+NodeJS(Express): Backend
+
+Notre choix s'est porté sur Node JS pour des raisons suivantes:<br>
+*
+*
+*
+
+
+
+MySQL : Base de données.
+>Le principal critère de sélection de MySQL comme base de données pour notre projet est la familiarité que nous avons avec celui-ci. Mais, nous avons aussi d'autres critères de sélection tels que sa facilité d'utilisation, sa rapidité compte tenu de la taille de notre application, sa  gratuité et surtout sa sécurité.
