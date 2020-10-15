@@ -50,7 +50,7 @@ rédigé par Joachim et Sébastien
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
 
-US3-Saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide.
+US3- En tant qu'utilisateur confiné, Je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
 
 rédigé par Degives Florian
 
