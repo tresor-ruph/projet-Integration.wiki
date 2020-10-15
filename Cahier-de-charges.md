@@ -26,13 +26,10 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 
 ### <u>Fonctionnalités de la plateforme</u>
 
-En tant qu'utilisateur j’aimerais pouvoir :<br>
+Rédigée par Fantuzzi Sébastien
 
-US1-M'inscrire sur la plateforme afin de pouvoir m'y connecter 
+US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce à mes informations. Voici les détails de ce que je veux :
 
-rédigé par Fantuzzi Sébastien
-
->Description :<br>
     -Un bouton “s’inscrire” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “validation”.<br>
     -Les informations nécessaires seront le nom, prénom, âge, N° de téléphone, adresse mail et adresse.<br>
     -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.<br>
@@ -42,9 +39,6 @@ rédigé par Fantuzzi Sébastien
     -Les zones de textes qui contiennent les infos sont centrées et alignées l’une à la suite de l’autre (donc une zone de texte par information).<br>
     -Le bouton de validation est aussi centré et situé après les zones de textes.<br>
     -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, les zones de textes sont réinitialisées et le contenu est envoyé en base de données. Si une zone de textes est remplie incorrectement, un message adéquat s’affiche en rouge juste au-dessus de la zone de texte concernée.<br>
-
->Critère de validation:<br>
-    {mettre les critères de validation pour ta US ici}
 
 US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
