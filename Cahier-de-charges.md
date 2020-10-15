@@ -61,7 +61,7 @@ Ces services sont basés sur le bénévolat, mais ils peuvent être rémunérés
 Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais peut facilement se reporter dans d’autres situations comme par exemple des personnes âgées ayant des difficultés physique/mentales, ou encore des personnes plus isolées.
 
 >Critère de validation:<br>
-    Cette user story est considérée comme terminée si l’utilisateur parvient à trouver une offre de service.
+    Cette user story est considérée comme terminée si l’utilisateur parvient à faire une demande de service.
 
 US4-Avoir accès aux demandes d'aide des autres afin de voir si je peux les réaliser
 
