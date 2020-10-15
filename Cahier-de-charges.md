@@ -95,7 +95,8 @@ US6-Avoir accès à mes informations afin de les modifier ou simplement consulte
 rédigé par Patrick Tchoupe
 
 >Description :<br>
-    L'utilisateur aura accès à ses informations personnelles à partir d'un onglet profil soit dans le but de juste les consulter ou pour apporter des modifications.
+    Dans une page Mon Profil, l'utilisateur pourra consulter ses informations et cliquer sur un Bouton <Modifier> afin de pouvoir modifier celles-ci. Il pourra aussi changer sa photo de profil.
+    L'utilisateur pourra notamment annuler ou enregistrer les modifications apportées à ses informations.
 
 >Critère de validation:<br>
     Cette user story sera considérée comme terminée lorsque l'utilisateur aura accès à ses données depuis l'onglet Profil et pourra modifier celles-ci.
