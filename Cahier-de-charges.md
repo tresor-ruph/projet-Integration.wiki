@@ -77,7 +77,7 @@ rédigé par Bouquoyoue Bilel
        - L'utilisateur peut trier les demandes selon leur géolocalisation
        - L'utilisateur peut se redirigé vers le profil d'un demandeur
 
-US5-Discuter avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin
+US5- En tant que utilisateur j'aimerais Discuter avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin
 
 rédigé par Tekadam Tresor
 >Description :<br>
