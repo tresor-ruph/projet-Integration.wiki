@@ -30,14 +30,14 @@ Rédigée par Fantuzzi Sébastien
 
 US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce à mes informations. Voici les détails de ce que je veux :
 
-    -Un bouton “s’inscrire” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “validation”.<br>
-    -Les informations nécessaires seront le nom, prénom, âge, N° de téléphone, adresse mail et adresse.<br>
-    -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.<br>
-    -Il y a une répétition du mot de passe pour la confirmation.<br>
-    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères. Pour l’âge : limitation à 3 chiffres maximum. Pour le N° de téléphone : limitation à 10 chiffres maximum.<br>
-    -Toutes les zones de textes sont obligatoires.<br>
+    -Un bouton “s’inscrire” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “validation”.
+    -Les informations nécessaires seront le nom, prénom, âge, N° de téléphone, adresse mail et adresse.
+    -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.
+    -Il y a une répétition du mot de passe pour la confirmation.
+    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères. Pour l’âge : limitation à 3 chiffres maximum. Pour le N° de téléphone : limitation à 10 chiffres maximum.
+    -Toutes les zones de textes sont obligatoires.
     -Les zones de textes qui contiennent les infos sont centrées et alignées l’une à la suite de l’autre (donc une zone de texte par information).<br>
-    -Le bouton de validation est aussi centré et situé après les zones de textes.<br>
+    -Le bouton de validation est aussi centré et situé après les zones de textes.
     -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, les zones de textes sont réinitialisées et le contenu est envoyé en base de données. Si une zone de textes est remplie incorrectement, un message adéquat s’affiche en rouge juste au-dessus de la zone de texte concernée.
 
 US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
