@@ -3,9 +3,10 @@
 React Native<br>
 
 Notre choix s'est porté sur React Native pour le front end de notre plateforme pour des raisons suivantes:<br>
-* Familiarité avec la librairie web React et Javascript
+*  Familiarité avec la librairie web React et Javascript
 *  Gain de temps avec le développement d'une application multiplateforme(OS/Android).
-* 
+*  Plusieurs packages au sein de la communauté nous permettant de réduire la charge de travail. 
+
 
 
 
