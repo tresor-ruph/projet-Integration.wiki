@@ -14,9 +14,9 @@ Notre choix s'est porté sur React Native pour le front end de notre plateforme 
 NodeJS(Express): Backend
 
 Notre choix s'est porté sur Node JS pour des raisons suivantes:<br>
-* Facilite d'apprentissage comparer a php étant donne que nous somme plus alaise avec javascript
-* plus grande communauté compare a flask
-* Tres extensible
+* Facilite d'apprentissage et d'implémentation car familiarité avec Javascript.
+* Grande communauté présente qui nous permettra de réduire la charge de travail grâce aux packages et de trouver des solutions à nos problèmes. 
+* Très extensible
 
 
 
