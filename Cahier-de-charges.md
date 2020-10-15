@@ -45,7 +45,7 @@ US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter de
 rédigé par Joachim, Sébastien et Martin
 
 >Description :<br>
-    Avec mon adresse mail et mon mot de passe, je veux pouvoir me connecter à mon compte.
+    Je veux une page avec une zone "mail" et une zone "mot de passe". Et donc, en inscrivant mon adresse mail et mon mot de passe, je veux pouvoir me connecter à mon compte.
 
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
