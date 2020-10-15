@@ -42,10 +42,10 @@ US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce �
 
 US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
-rédigé par Joachim et Sébastien
+rédigé par Joachim, Sébastien et Martin
 
 >Description :<br>
-    {Mettre la description ici}
+    Avec mon adresse mail et mon mot de passe, je veux pouvoir me connecter à mon compte.
 
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
