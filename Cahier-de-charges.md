@@ -81,7 +81,7 @@ _**rédigé par Bouquoyoue Bilel**_
 ### US5- En tant qu'utilisateur j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
 
 **rédigé par Tekadam Tresor**
->_Description :<br><br>_
+>**_Description :<br><br>_**
 * L'utilisateur peut accéder au salon de discussion de 2 manières. Soit depuis un Button "discussion" se trouvant sur le profil de la personne a contacter (user story 1) ou en cliquant sur le contact depuis le répertoire(user story 8).<br>
 * Dans le salon de discussion l'utilisateur doit pouvoir saisir son message depuis une zone de texte et chaque message a une taille max de 100 caractères<br>
 * Les messages envoyés doivent se trouver sur le coté droit de l'écran avec un fond bleu et ceux reçus du cote gauche avec un fond rouge<br>
@@ -90,7 +90,7 @@ _**rédigé par Bouquoyoue Bilel**_
 * A travers une icônessituée a la fin de la zone texte, l'utilisateur aura la possibilité d'envoyer des images dans le salon de discussion(une sélection d'image a la fois)<br>
 * deux icônes se situant a l'entête de l'écran vont permettre aux utilisateurs de communiquer par appel vidéo(user story x) et audio(user story y).<br><br>
 ![Capture d’écran (83)](https://user-images.githubusercontent.com/52448401/96773853-71a4db00-13e5-11eb-9676-404b0695033e.jpg)
->Critère de validation:<br><br>
+>_**Critère de validation:<br><br>**_
     Cette user story est considéré comme terminé si :<br>
 * L'utilisateur peut envoyer un message et des images à la personne voulue.<br>
 * L’utilisateur peut supprimer un message du salon de discussion.
