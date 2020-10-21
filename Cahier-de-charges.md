@@ -26,10 +26,11 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 
 ### <u>Fonctionnalités de la plateforme</u>
 
-Rédigée par Fantuzzi Sébastien
 
-US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce à mes informations. Voici les détails de ce que je veux :
+### US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce à mes informations. Voici les détails de ce que je veux :
 
+
+_**Rédigée par Fantuzzi Sébastien**_<br>
     -Un bouton “s’inscrire” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “validation”.
     -Les informations nécessaires seront le nom, prénom, âge, N° de téléphone, adresse mail et adresse.
     -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.
@@ -40,9 +41,9 @@ US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce �
     -Le bouton de validation est aussi centré et situé après les zones de textes.
     -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, les zones de textes sont réinitialisées et le contenu est envoyé en base de données. Si une zone de textes est remplie incorrectement, un message adéquat s’affiche en rouge juste au-dessus de la zone de texte concernée.
 
-US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
+### US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
-rédigé par Joachim, Sébastien et Martin
+_**rédigé par Joachim, Sébastien et Martin**_
 
 >Description :<br>
     Je veux une page avec une zone "mail" et une zone "mot de passe". Et donc, en inscrivant mon adresse mail et mon mot de passe, je veux pouvoir me connecter à mon compte.
@@ -50,9 +51,9 @@ rédigé par Joachim, Sébastien et Martin
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
 
-US3- En tant qu'utilisateur confiné, Je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
+### US3- En tant qu'utilisateur confiné, Je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
 
-rédigé par Degives Florian
+_**rédigé par Degives Florian**_
 
 >Description :<br>
 Une interface dans laquelle s’ajoute des offres de services quelconques proposés par des personnes bénévoles fournissant leurs disponibilités sera disponible pour les personnes ayant besoin d’un service.<br>
@@ -63,9 +64,9 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 >Critère de validation:<br>
     Cette user story est considérée comme terminée si l’utilisateur parvient à faire une demande de service.
 
-US4-Avoir accès aux demandes d'aide des autres afin de voir si je peux les réaliser
+### US4-Avoir accès aux demandes d'aide des autres afin de voir si je peux les réaliser
 
-rédigé par Bouquoyoue Bilel
+_**rédigé par Bouquoyoue Bilel**_
 
 >Description :<br>
     En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles autour de moi afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Je dois pouvoir décider d'afficher les demandes de services en fonction de leur géolocalisation ( exemple : afficher seulement les demandes à 5km de moi). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur et un bouton lien vers son profil.
@@ -77,22 +78,28 @@ rédigé par Bouquoyoue Bilel
        - L'utilisateur peut trier les demandes selon leur géolocalisation
        - L'utilisateur peut se redirigé vers le profil d'un demandeur
 
-US5- En tant que utilisateur j'aimerais Discuter avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin
+### US5- En tant qu'utilisateur j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
 
-rédigé par Tekadam Tresor
->Description :<br>
-     A travers un Button “discussion” ce trouvant sur le profile de la personne à contacter(user story 1 ) l’utilisateur devrait pouvoir accéder à un salon de discussion  permettant d'échanger par message avec celui ci. Il faudrait aussi stocker l’historique des messages soit dans une base de données ou une plateforme en ligne et lors d’une nouvelles discussion les 20 dernier message doivent de la discussion doivent être affiché.
-    L’utilisateur devra avoir la possibilité d’envoyer des images dans la discussion.
-    L’utilisateur devra pouvoir supprimer un message du salon de discussion mais alors un “message supprimé devra se trouver à la place de ce message”.
-
->Critère de validation:<br>
+**rédigé par Tekadam Tresor**
+>_Description :<br><br>_
+* L'utilisateur peut accéder au salon de discussion de 2 manières. Soit depuis un Button "discussion" se trouvant sur le profil de la personne a contacter (user story 1) ou en cliquant sur le contact depuis le répertoire(user story 8).<br>
+* Dans le salon de discussion l'utilisateur doit pouvoir saisir son message depuis une zone de texte et chaque message a une taille max de 100 caractères<br>
+* Les messages envoyés doivent se trouver sur le coté droit de l'écran avec un fond bleu et ceux reçus du cote gauche avec un fond rouge<br>
+* l'utilisateur pourra a chaque fois consulter les 20 derniers messages de la discussion ainsi que les dates auxquelles ces messages ont été envoyé.<br>
+* L’utilisateur devra pouvoir supprimer un message du salon de discussion mais alors un "message supprimé" devra se trouver à la place de ce message.<br>
+* A travers une icônessituée a la fin de la zone texte, l'utilisateur aura la possibilité d'envoyer des images dans le salon de discussion(une sélection d'image a la fois)<br>
+* deux icônes se situant a l'entête de l'écran vont permettre aux utilisateurs de communiquer par appel vidéo(user story x) et audio(user story y).<br><br>
+![Capture d’écran (83)](https://user-images.githubusercontent.com/52448401/96773853-71a4db00-13e5-11eb-9676-404b0695033e.jpg)
+>Critère de validation:<br><br>
     Cette user story est considéré comme terminé si :<br>
-        - L'utilisateur peut envoyer un message et des images à la personne voulue.<br>
-        - L’utilisateur peut supprimer un message du salon de discussion.
+* L'utilisateur peut envoyer un message et des images à la personne voulue.<br>
+* L’utilisateur peut supprimer un message du salon de discussion.
+* L'utilisateur peut voir les 20 derniers messages de la discussion
 
-US6-Avoir accès à mes informations afin de les modifier ou simplement consulter
 
-rédigé par Patrick Tchoupe
+### US6-Avoir accès à mes informations afin de les modifier ou simplement consulter
+
+_**rédigé par Patrick Tchoupe**_
 
 >Description :<br>
     Dans une page Mon Profil, l'utilisateur pourra consulter ses informations et cliquer sur un Bouton <Modifier> afin de pouvoir modifier celles-ci. Il pourra aussi changer sa photo de profil.
@@ -101,9 +108,9 @@ rédigé par Patrick Tchoupe
 >Critère de validation:<br>
     Cette user story sera considérée comme terminée lorsque l'utilisateur aura accès à ses données depuis l'onglet Profil et pourra modifier celles-ci.
 
-US7-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
+### US7-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
 
-rédigé par Perdaens Martin
+_**rédigé par Perdaens Martin**_
 
 
 >Description :<br>
