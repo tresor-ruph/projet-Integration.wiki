@@ -49,7 +49,10 @@ _**rédigé par Joachim, Sébastien et Martin**_
     Je veux une page avec une zone "mail" et une zone "mot de passe". Et donc, en inscrivant mon adresse mail et mon mot de passe, je veux pouvoir me connecter à mon compte.
 
 >Critère de validation:<br>
-    {mettre les critères de validation pour ta US ici}
+    Cette user story est terminer lorsque: 
+    -L'utilisateur peut s'inscrire et que ces informations soient enregistrer dans la base de données.
+    - L'utilisateur peut se connecter en rentrant ces informations de login et accéder à l'espace demande.
+
 
 ### US3- En tant qu'utilisateur confiné, Je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
 
@@ -127,7 +130,7 @@ _**rédigé par Perdaens Martin**_
 
 
 >Critère de validation:<br>
-    {mettre les critères de validation pour ta US ici}
+    Cette US est valider si les utilisateurs peuvent recevoir des notifiactions quand leurs demandes sont finie ou prise par un autre utilisateur 
 
 US8-Discuter par appel audio  
 
