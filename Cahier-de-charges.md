@@ -82,19 +82,20 @@ _**rédigé par Bouquoyoue Bilel**_
 
 **rédigé par Tekadam Tresor**
 >**_Description :<br><br>_**
-* L'utilisateur peut accéder au salon de discussion de 2 manières. Soit depuis un Button "discussion" se trouvant sur le profil de la personne a contacter (user story 1) ou en cliquant sur le contact depuis le répertoire(user story 8).<br>
-* Dans le salon de discussion l'utilisateur doit pouvoir saisir son message depuis une zone de texte et chaque message a une taille max de 100 caractères<br>
-* Les messages envoyés doivent se trouver sur le coté droit de l'écran avec un fond bleu et ceux reçus du cote gauche avec un fond rouge<br>
-* l'utilisateur pourra a chaque fois consulter les 20 derniers messages de la discussion ainsi que les dates auxquelles ces messages ont été envoyé.<br>
-* L’utilisateur devra pouvoir supprimer un message du salon de discussion mais alors un "message supprimé" devra se trouver à la place de ce message.<br>
-* A travers une icônessituée a la fin de la zone texte, l'utilisateur aura la possibilité d'envoyer des images dans le salon de discussion(une sélection d'image a la fois)<br>
-* deux icônes se situant a l'entête de l'écran vont permettre aux utilisateurs de communiquer par appel audio(user story 12) et vidéo((user story 13).<br><br>
+    * L'utilisateur peut accéder au salon de discussion de 2 manières. Soit depuis un Button "discussion" se trouvant sur le profil de la personne a contacter (user story 1) ou en cliquant sur le contact depuis le répertoire(user story 8).<br>
+    * Dans le salon de discussion l'utilisateur doit pouvoir saisir son message depuis une zone de texte et chaque message a une taille max de 100 caractères<br>
+    * Les messages envoyés doivent se trouver sur le coté droit de l'écran avec un fond bleu et ceux reçus du cote gauche avec un fond rouge<br>
+    * l'utilisateur pourra a chaque fois consulter les 20 derniers messages de la discussion ainsi que les dates auxquelles ces messages ont été envoyé.<br>
+    * L’utilisateur devra pouvoir supprimer un message du salon de discussion mais alors un "message supprimé" devra se trouver à la place de ce message.<br>
+    * A travers une icônessituée a la fin de la zone texte, l'utilisateur aura la possibilité d'envoyer des images dans le salon de discussion(une sélection d'image a la fois)<br>
+    * deux icônes se situant a l'entête de l'écran vont permettre aux utilisateurs de communiquer par appel audio(user story 12) et vidéo((user story 13).<br><br>
 ![Capture d’écran (83)](https://user-images.githubusercontent.com/52448401/96773853-71a4db00-13e5-11eb-9676-404b0695033e.jpg)
->_**Critère de validation:<br><br>**_
-    Cette user story est considéré comme terminé si :<br>
-* L'utilisateur peut envoyer un message et des images à la personne voulue.<br>
-* L’utilisateur peut supprimer un message du salon de discussion.
-* L'utilisateur peut voir les 20 derniers messages de la discussion
+
+>_**Critère de validation:<br>**_
+Cette user story est considéré comme terminé si :<br>
+    - L'utilisateur peut envoyer un message et des images à la personne voulue.<br>
+    - L’utilisateur peut supprimer un message du salon de discussion.<br>
+    - L'utilisateur peut voir les 20 derniers messages de la discussion
 
 
 ### US6-Avoir accès à mes informations afin de les modifier ou simplement consulter
@@ -106,7 +107,10 @@ _**rédigé par Patrick Tchoupe**_
     L'utilisateur pourra notamment annuler ou enregistrer les modifications apportées à ses informations.
 
 >Critère de validation:<br>
-    Cette user story sera considérée comme terminée lorsque l'utilisateur aura accès à ses données depuis l'onglet Profil et pourra modifier celles-ci.
+    Cette user story sera considérée comme terminée lorsque:<br>
+    - L'utilisateur aura accès à ses données depuis l'onglet Profil.<br>
+    -L'utilisateur pourra modifier ses informations.<br>
+    -L'utilisateur pourra enregistrer les modifications ou les annuler.
 
 ### US7-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
 
@@ -135,7 +139,9 @@ rédigé par joachim sanglier
 >Critère de validation:<br>
     {mettre les critères de validation pour ta US ici}
 
-
+US9-Discuter par appel vidéo.<br>
+US10- Avoir un historique de mes demandes.<br>
+US11-Supprimer une demande de service saisie.
 
 
 
