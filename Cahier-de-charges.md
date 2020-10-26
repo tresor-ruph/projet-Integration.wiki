@@ -21,7 +21,7 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
      
 * Application mobile
 * Base de données
-* Service de VOIP et service mail
+* Service de VOIP
 * Service de géolocalisation.
 
 ### <u>Fonctionnalités de la plateforme</u>
@@ -31,15 +31,15 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 
 
 _**Rédigée par Fantuzzi Sébastien**_<br>
-    -Un bouton “s’inscrire” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “validation”.
-    -Les informations nécessaires seront le nom, prénom, âge, N° de téléphone, adresse mail et adresse.
-    -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.
-    -Il y a une répétition du mot de passe pour la confirmation.
-    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères. Pour l’âge : limitation à 3 chiffres maximum. Pour le N° de téléphone : limitation à 10 chiffres maximum.
-    -Toutes les zones de textes sont obligatoires.
+    -Un bouton “s’inscrire” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “validation”.<br>
+    -Les informations nécessaires seront le nom, prénom, âge, N° de téléphone, adresse mail et adresse.<br>
+    -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.<br>
+    -Il y a une répétition du mot de passe pour la confirmation.<br>
+    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères. Pour l’âge : limitation à 3 chiffres maximum. Pour le N° de téléphone : limitation à 10 chiffres maximum.<br>
+    -Toutes les zones de textes sont obligatoires.<br>
     -Les zones de textes qui contiennent les infos sont centrées et alignées l’une à la suite de l’autre (donc une zone de texte par information).<br>
-    -Le bouton de validation est aussi centré et situé après les zones de textes.
-    -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, les zones de textes sont réinitialisées et le contenu est envoyé en base de données. Si une zone de textes est remplie incorrectement, un message adéquat s’affiche en rouge juste au-dessus de la zone de texte concernée.
+    -Le bouton de validation est aussi centré et situé après les zones de textes.<br>
+    -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, les zones de textes sont réinitialisées et le contenu est envoyé en base de données. Si une zone de textes est remplie incorrectement, un message adéquat s’affiche en rouge juste au-dessus de la zone de texte concernée.<br>
 
 ### US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
@@ -105,14 +105,17 @@ Cette user story est considéré comme terminé si :<br>
 _**rédigé par Patrick Tchoupe**_
 
 >Description :<br>
-    Dans une page Mon Profil, l'utilisateur pourra consulter ses informations et cliquer sur un Bouton <Modifier> afin de pouvoir modifier celles-ci. Il pourra aussi changer sa photo de profil.
-    L'utilisateur pourra notamment annuler ou enregistrer les modifications apportées à ses informations.
+    - L'utilisateur accède à ses informations personnelles en cliquant sur le bouton Profil.<br>
+    - L'utilisateur consulte ses informations.<br>
+    - L'utilisateur pourra modifier ses informations en cliquant sur le bouton Modifier.<br>
+    - L'utilisateur pourra enregistrer les modifications faites en cliquant sur le bouton Enregistrer.<br>
+    - L'utilisateur pourra annuler les modifications faites en cliquant sur le bouton Annuler. 
 
 >Critère de validation:<br>
     Cette user story sera considérée comme terminée lorsque:<br>
     - L'utilisateur aura accès à ses données depuis l'onglet Profil.<br>
-    -L'utilisateur pourra modifier ses informations.<br>
-    -L'utilisateur pourra enregistrer les modifications ou les annuler.
+    - L'utilisateur pourra modifier ses informations.<br>
+    - L'utilisateur pourra enregistrer les modifications ou les annuler.
 
 ### US7-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
 
@@ -131,9 +134,9 @@ _**rédigé par Perdaens Martin**_
 >Critère de validation:<br>
     Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand leurs demandes sont finie ou prise par un autre utilisateur.<br> 
 
-US8-Discuter par appel audio  
+### US8-Discuter par appel audio  
 
-rédigé par joachim sanglier
+_**rédigé par joachim sanglier**_
 
 >Description :<br>
      Si l’appel n'aboutit pas (le correspondant n’est pas en ligne) j’aimerais pouvoir laisser un Voice mail et de pouvoir consulter à mon tour les Voice mails laisse par d’autres utilisateurs.
