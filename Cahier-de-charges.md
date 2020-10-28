@@ -90,12 +90,17 @@ _**rédigé par Bouquoyoue Bilel**_
     - Le message du correspondant doit être accompagne pas ca photo de profil
     - l'utilisateur pourra a chaque fois consulter les 20 derniers messages de la discussion ainsi que les dates et heures auxquelles ces messages ont été envoyé.<br>
     - Nous utiliserons firebase comme serveur pour le salon de discussion et donc firestore nous servira de Base de donne. Firebase  s'intègre facilement avec des applications mobile surtout avec react native comme c'est dans notre cas. 
-
     - Pour l'UI nous allons utiliser la librairie Gifted chat de react native. Gifted chat fournis une interface agréable avec la possibilité customiser celle ci a l'aide des props. 
 
    
 
-![Capture d’écran (83)](https://user-images.githubusercontent.com/52448401/96773853-71a4db00-13e5-11eb-9676-404b0695033e.jpg)
+![Capture d’écran (97)](https://user-images.githubusercontent.com/52448401/97508150-32473300-197f-11eb-8756-4febcbbeecd3.jpg)
+
+
+>_**En cas d'erreur :<br>**_
+L'utilisateur reçois juste une erreur "service non disponible" en rouge pour spécifier une erreur de connexion au serveur.
+![Capture d’écran (97)](https://user-images.githubusercontent.com/52448401/97507876-7554d680-197e-11eb-9074-74c9655dc3ee.jpg)
+
 
 >_**Critère de validation:<br>**_
 Cette user story est considéré comme terminé si :<br>
