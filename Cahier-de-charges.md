@@ -98,7 +98,7 @@ _**rédigé par Bouquoyoue Bilel**_
 
 
 >_**En cas d'erreur :<br>**_
-L'utilisateur reçois juste une erreur "service non disponible" en rouge pour spécifier une erreur de connexion au serveur.
+L'utilisateur reçoit juste une erreur "service non disponible" en rouge pour spécifier une erreur de connexion au serveur.<br>
 ![Capture d’écran (97)](https://user-images.githubusercontent.com/52448401/97507876-7554d680-197e-11eb-9074-74c9655dc3ee.jpg)
 
 
@@ -116,9 +116,12 @@ _**rédigé par Patrick Tchoupe**_
 >Description :<br>
     - L'utilisateur accède à ses informations personnelles en cliquant sur le bouton Profil.<br>
     - L'utilisateur consulte ses informations.<br>
+    ![Capture d’écran (97)](https://firebasestorage.googleapis.com/v0/b/helper1348.appspot.com/o/p1.PNG?alt=media&token=7dac7854-e761-4238-8ff5-2f27eb420fed)<br>
     - L'utilisateur pourra modifier ses informations en cliquant sur le bouton Modifier.<br>
+    - L'image de profil de l'utilisateur est stockée sur firebase et le lien de téléchargement de cette image est stockée dans notre base de données.<br>
     - L'utilisateur pourra enregistrer les modifications faites en cliquant sur le bouton Enregistrer.<br>
-    - L'utilisateur pourra annuler les modifications faites en cliquant sur le bouton Annuler. 
+    - L'utilisateur pourra annuler les modifications faites en cliquant sur le bouton Annuler.<br>
+    ![Capture d’écran (97)](https://firebasestorage.googleapis.com/v0/b/helper1348.appspot.com/o/save.PNG?alt=media&token=7988949a-5008-42ba-a35e-fa9b3dc4c3df)
 
 >Critère de validation:<br>
     Cette user story sera considérée comme terminée lorsque:<br>
