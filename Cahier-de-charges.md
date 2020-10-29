@@ -35,7 +35,9 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Les informations nécessaires seront le nom, prénom, date de naissance, adresse mail et adresse.<br>
     -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.<br>
     -Il y a une répétition du mot de passe pour la confirmation.<br>
-    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères.  
+    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères.
+    -L'email doit contenir '@' et '.' et doit contenir au moins 8 caractères.
+    -La date de naissance doit s'écrire sous le format (jour,mois,année).
     -Toutes les zones de textes sont obligatoires.<br>
     -Les zones de textes qui contiennent les infos sont centrées et alignées l’une à la suite de l’autre (donc une zone de texte par information).<br>
     -Le bouton de validation est aussi centré et situé après les zones de textes.<br>
