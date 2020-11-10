@@ -139,10 +139,10 @@ _**rédigé par Perdaens Martin**_
 
 
 >Description :<br>
-    En tant que personnes rendant un service, j’aimerais envoyer une notification pour avertir la personne demandant de l’aide que je lui ai envoyé un message.<br>
-    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui me m’aide m'envoye des messages.<br>
-    En tant qu'utilisateur utilisant l'application, j'aimerai savoir qui m'envoie un message, le contenu du message et quand il a été envoyé
->Critère de validation:<br>
+    En tant que personnes rendant un service, j’aimerais envoyer une notification pour avertir la personne demandant de l’aide qu'il a reçu un message de moi.<br>
+    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui m’aide m'a envoyé des messages.<br>
+    En tant qu'utilisateur utilisant l'application, j'aimerai savoir qui m'envoie un message, le contenu du message et quand il a été envoyé.<br><br>  
+    Critère de validation:<br>
     Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand ils recoivent une message d'une conversation avec les informations cité plus haut .<br> 
 
 ### US8-Discuter par appel audio  
