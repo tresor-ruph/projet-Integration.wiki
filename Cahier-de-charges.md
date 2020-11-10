@@ -139,16 +139,11 @@ _**rédigé par Perdaens Martin**_
 
 
 >Description :<br>
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer une notification pour avertir la personne demandant de l’aide afin de signaler ma présence.<br>
-    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui me m’aide est présente ou à fini.<br>
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer un email pour avertir la personne demandant de l’aide afin de signaler ma présence.<br>
-    En tant que personnes rendant un service, j’aimerais pouvoir envoyer des notifications avec un texte personnaliser.<br>
-    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j’envoie une notification et un email.<br>
-    En tant que personnes rendant un service, j’aimerais pouvoir sélectionner la personne à qui j'envoie une notification pour l’avertir de ma présence.
-
-
+    En tant que personnes rendant un service, j’aimerais envoyer une notification pour avertir la personne demandant de l’aide que je lui ai envoyé un message.<br>
+    En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui me m’aide m'envoye des messages.<br>
+    En tant qu'utilisateur utilisant l'application, j'aimerai savoir qui m'envoie un message, le contenu du message et quand il a été envoyé
 >Critère de validation:<br>
-    Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand leurs demandes sont finie ou prise par un autre utilisateur.<br> 
+    Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand ils recoivent une message d'une conversation avec les informations cité plus haut .<br> 
 
 ### US8-Discuter par appel audio  
 
