@@ -82,10 +82,10 @@ _**rédigé par Bouquoyoue Bilel**_
 
 >Critère de validation:<br>
     Cette user story est considéré comme terminé si :<br>
-       - L'utilisateur peut utiliser un catalogue regroupant les demandes
-       - L'utilisateur peut trier les demandes selon leur type
-       - L'utilisateur peut trier les demandes selon le code postal du demandeur
-       - L'utilisateur peut se redirigé vers le profil d'un demandeur
+       - L'utilisateur peut utiliser un catalogue regroupant les demandes <br>
+       - L'utilisateur peut trier les demandes selon leur type <br>
+       - L'utilisateur peut trier les demandes selon le code postal du demandeur <br>
+       - L'utilisateur peut se redirigé vers le profil d'un demandeur <br>
 
 ### US5- En tant qu'utilisateur j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
 
