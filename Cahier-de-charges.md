@@ -88,6 +88,7 @@ _**rédigé par Bouquoyoue Bilel**_
        - L'utilisateur peut se redirigé vers le profil d'un demandeur <br>
 
 ![unknown](https://user-images.githubusercontent.com/56070747/98916001-ef32a700-24ca-11eb-888e-f2d21b469256.png)
+![unknown (1)](https://user-images.githubusercontent.com/56070747/98916340-58b2b580-24cb-11eb-9fcd-038d02d1b2a6.png)
 
 
 ### US5- En tant qu'utilisateur j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
