@@ -150,10 +150,10 @@ _**rédigé par Patrick Tchoupe**_
 >Description :<br>
     - Un utilisateur ayant oublié son mot de passe doit avoir accès à une page permettant de réinitialiser son mot de passe.
     - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialiser.
-    - L'utilisateur sera ensuite redirigé vers une autre page, afin de rentrer la réponse à sa question secrète ( préalablement entrée dans le formulaire 
+    - L'utilisateur devra ensuite rentrer sa réponse à sa question secrète ( préalablement entrée dans le formulaire 
       d'inscription.
-    - L'utilisateur pourra ensuite réinitialiser son mot de passe si la réponse secrète liée au mail inscrit concorde, sans quoi il sera impossible pour 
-      l'utilisateur de réinitialiser son mot de passe.
+    - L'utilisateur devra ensuite entrer son nouveau mot de passe et le confirmer.
+    - L'utilisateur pourra réinitialiser son mot de passe si la réponse secrète concorde avec celle rentrée lors de l'inscription
 
 >Critère de validation:<br>
     - Cette us sera terminée lorsqu'un utilisateur pourra réinitialiser son mot de passe.
