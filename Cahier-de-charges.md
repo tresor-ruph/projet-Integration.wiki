@@ -47,13 +47,13 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
 
 Critère de validation : L'utilisateur arrive à créer un compte (càd qu'il n'y a plus d'alerte qui s'affiche) et celui-ci est présent en DB.<br>
 Page d'accueil : <br>
-![page d'accueil](https://user-images.githubusercontent.com/56149268/98917083-3c634880-24cc-11eb-9087-4cc00a73c4e8.jpg)
+![page d'accueil](https://user-images.githubusercontent.com/56149268/98917083-3c634880-24cc-11eb-9087-4cc00a73c4e8.jpg)<br>
 zones de texte : <br>
-![Capture d'écrans_20201112-095821](https://user-images.githubusercontent.com/56149268/98918505-fb6c3380-24cd-11eb-8342-6c00ae2e0b5b.png)
+![Capture d'écrans_20201112-095821](https://user-images.githubusercontent.com/56149268/98918505-fb6c3380-24cd-11eb-8342-6c00ae2e0b5b.png)<br>
 force du mot de passe et mot de passe caché : <br>
-![passmeter rouge-mdp cache](https://user-images.githubusercontent.com/56149268/98920264-31121c00-24d0-11eb-80e5-6135ae2de1d2.jpg)
+![passmeter rouge-mdp cache](https://user-images.githubusercontent.com/56149268/98920264-31121c00-24d0-11eb-80e5-6135ae2de1d2.jpg)<br>
 force du mot de passe et mot de passe visible : <br>
-![passmeter vert-mdp visible](https://user-images.githubusercontent.com/56149268/98920268-32dbdf80-24d0-11eb-9770-86285d82198b.jpg)
+![passmeter vert-mdp visible](https://user-images.githubusercontent.com/56149268/98920268-32dbdf80-24d0-11eb-9770-86285d82198b.jpg)<br>
 
 
 ### US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
