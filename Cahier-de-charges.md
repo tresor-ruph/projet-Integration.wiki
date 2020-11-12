@@ -31,7 +31,7 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 
 
 _**Rédigée par Fantuzzi Sébastien**_<br>
-    -Un bouton “s’inscrire” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “s'inscrire”.<br>
+    -Un bouton “Inscrivez-vous” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “s'inscrire”.<br>
     -Les informations nécessaires seront le nom, prénom, date de naissance, adresse mail et adresse.<br>
     -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.<br>
     -Il y a une barre qui indique la force du mot de passe.
