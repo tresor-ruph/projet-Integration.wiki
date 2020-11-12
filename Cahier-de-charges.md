@@ -46,9 +46,13 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, on est redirigé vers une page nous informant de la réussite de l'inscription et qui contient un bouton "se connecter" qui redirige vers la page d'accueil. Si une zone de texte est remplie incorrectement, un message adéquat s’affiche sous forme d'alerte.<br>
 
 Critère de validation : L'utilisateur arrive à créer un compte (càd qu'il n'y a plus d'alerte qui s'affiche) et celui-ci est présent en DB.<br>
+Page d'accueil : <br>
 ![page d'accueil](https://user-images.githubusercontent.com/56149268/98917083-3c634880-24cc-11eb-9087-4cc00a73c4e8.jpg)
+zones de texte : <br>
 ![Capture d'écrans_20201112-095821](https://user-images.githubusercontent.com/56149268/98918505-fb6c3380-24cd-11eb-8342-6c00ae2e0b5b.png)
+force du mot de passe et mot de passe caché : <br>
 ![passmeter rouge-mdp cache](https://user-images.githubusercontent.com/56149268/98920264-31121c00-24d0-11eb-80e5-6135ae2de1d2.jpg)
+force du mot de passe et mot de passe visible : <br>
 ![passmeter vert-mdp visible](https://user-images.githubusercontent.com/56149268/98920268-32dbdf80-24d0-11eb-9770-86285d82198b.jpg)
 
 
