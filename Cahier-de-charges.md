@@ -54,6 +54,9 @@ Force du mot de passe et mot de passe caché : <br>
 ![passmeter rouge-mdp cache](https://user-images.githubusercontent.com/56149268/98920264-31121c00-24d0-11eb-80e5-6135ae2de1d2.jpg)<br>
 Force du mot de passe et mot de passe visible : <br>
 ![passmeter vert-mdp visible](https://user-images.githubusercontent.com/56149268/98920268-32dbdf80-24d0-11eb-9770-86285d82198b.jpg)<br>
+Page d'inscription réussie : <br>
+![inscription reussie](https://user-images.githubusercontent.com/56149268/98921611-cb269400-24d1-11eb-8856-0653ec421366.jpg)<br>
+
 
 
 ### US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
