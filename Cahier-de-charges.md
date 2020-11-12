@@ -76,12 +76,13 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 _**rédigé par Bouquoyoue Bilel**_
 
 >Description :<br>
-    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur et un bouton lien vers son profil.
+    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur et un bouton lien vers son profil. Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes.
 
 >Critère de validation:<br>
     Cette user story est considéré comme terminé si :<br>
        - L'utilisateur peut utiliser un catalogue regroupant les demandes
        - L'utilisateur peut trier les demandes selon leur type
+       - L'utilisateur peut trier les demandes selon le code postal du demandeur
        - L'utilisateur peut se redirigé vers le profil d'un demandeur
 
 ### US5- En tant qu'utilisateur j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
