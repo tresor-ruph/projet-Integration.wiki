@@ -140,7 +140,25 @@ _**rédigé par Patrick Tchoupe**_
     - L'utilisateur pourra modifier ses informations.<br>
     - L'utilisateur pourra enregistrer les modifications ou les annuler.
 
-### US7-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
+
+### US7 - Réinitialisation de mot de passe
+
+    En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe si j'ai oublié celui-ci afin d'avoir de nouveau accès à mon compte Help- 
+    Recover.
+
+>Description :<br>
+    - Un utilisateur ayant oublié son mot de passe doit avoir accès à une page permettant de réinitialiser son mot de passe.
+    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialiser.
+    - L'utilisateur sera ensuite redirigé vers une autre page, afin de rentrer la réponse à sa question secrète ( préalablement entrée dans le formulaire 
+      d'inscription.
+    - L'utilisateur pourra ensuite réinitialiser son mot de passe si la réponse secrète liée au mail inscrit concorde, sans quoi il sera impossible pour 
+      l'utilisateur de réinitialiser son mot de passe.
+
+>Critère de validation:<br>
+    - Cette us sera terminée lorsqu'un utilisateur pourra réinitialiser son mot de passe.
+
+
+### US8-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
 
 _**rédigé par Perdaens Martin**_
 
@@ -152,7 +170,7 @@ _**rédigé par Perdaens Martin**_
     Critère de validation:<br>
     Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand ils recoivent une message d'une conversation avec les informations cité plus haut .<br> 
 
-### US8-Discuter par appel audio  
+### US9-Discuter par appel audio  
 
 _**rédigé par joachim sanglier**_
 
