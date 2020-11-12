@@ -36,16 +36,16 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.<br>
     -Il y a une barre qui indique la force du mot de passe.
     -Il y a une répétition du mot de passe pour la confirmation.<br>
-    -Il y a un switch qui permet de dévoiler/recacher le mot de passe (ainsi que celui répété).
-    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères.
-    -L'email doit contenir '@' et '.' et doit contenir au moins 8 caractères.
-    -La date de naissance doit s'écrire sous le format "jour,mois,année".
+    -Il y a un switch qui permet de dévoiler/recacher le mot de passe (ainsi que celui répété).<br>
+    -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères.<br>
+    -L'email doit contenir '@' et '.' et doit contenir au moins 8 caractères.<br>
+    -La date de naissance doit s'écrire sous le format "jour,mois,année".<br>
     -Toutes les zones de textes sont obligatoires.<br>
     -Les zones de textes qui contiennent les infos sont centrées et alignées l’une à la suite de l’autre (donc une zone de texte par information).<br>
     -Le bouton de validation est aussi centré et situé après les zones de textes.<br>
-    -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, on est redirigé vers une page nous informant de la réussite de l'inscription et qui contient un bouton "se connecter" qui redirige vers la page d'accueil. Si une zone de textes est remplie incorrectement, un message adéquat s’affiche sous forme d'alerte.<br>
+    -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, on est redirigé vers une page nous informant de la réussite de l'inscription et qui contient un bouton "se connecter" qui redirige vers la page d'accueil. Si une zone de texte est remplie incorrectement, un message adéquat s’affiche sous forme d'alerte.<br>
 
-Critère de validation : L'utilisateur arrive à créer un compte et celui-ci est présent en DB.
+Critère de validation : L'utilisateur arrive à créer un compte (càd qu'il respecte toutes les règles) et celui-ci est présent en DB.
 
 ### US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
