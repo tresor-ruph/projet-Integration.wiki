@@ -88,9 +88,14 @@ _**rédigé par Bouquoyoue Bilel**_
        - L'utilisateur peut trier les demandes selon leur type <br>
        - L'utilisateur peut trier les demandes selon le code postal du demandeur <br>
        - L'utilisateur peut se redirigé vers le profil d'un demandeur <br>
-
-![unknown](https://user-images.githubusercontent.com/56070747/98916001-ef32a700-24ca-11eb-888e-f2d21b469256.png)
-![unknown (1)](https://user-images.githubusercontent.com/56070747/98916340-58b2b580-24cb-11eb-9fcd-038d02d1b2a6.png)
+Page d'accueil :<br>
+![unknown](https://user-images.githubusercontent.com/56070747/98916001-ef32a700-24ca-11eb-888e-f2d21b469256.png)<br>
+Zones de texte :<br>
+![unknown (1)](https://user-images.githubusercontent.com/56070747/98916340-58b2b580-24cb-11eb-9fcd-038d02d1b2a6.png)<br>
+Force du mot de passe et mot de passe caché : <br>
+![passmeter rouge-mdp cache](https://user-images.githubusercontent.com/56149268/98920264-31121c00-24d0-11eb-80e5-6135ae2de1d2.jpg)<br>
+Force du mot de passe et mot de passe visible: <br>
+![passmeter vert-mdp visible](https://user-images.githubusercontent.com/56149268/98920268-32dbdf80-24d0-11eb-9770-86285d82198b.jpg)<br>
 
 
 ### US5- En tant qu'utilisateur j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
