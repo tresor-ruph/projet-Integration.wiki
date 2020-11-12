@@ -46,6 +46,8 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes, on est redirigé vers une page nous informant de la réussite de l'inscription et qui contient un bouton "se connecter" qui redirige vers la page d'accueil. Si une zone de texte est remplie incorrectement, un message adéquat s’affiche sous forme d'alerte.<br>
 
 Critère de validation : L'utilisateur arrive à créer un compte (càd qu'il n'y a plus d'alerte qui s'affiche) et celui-ci est présent en DB.
+(https://user-images.githubusercontent.com/56149268/98917083-3c634880-24cc-11eb-9087-4cc00a73c4e8.jpg)
+
 
 ### US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
