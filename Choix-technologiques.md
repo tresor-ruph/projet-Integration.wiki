@@ -1,3 +1,5 @@
+
+![techno](https://user-images.githubusercontent.com/37470814/98967606-f24e8700-250c-11eb-965b-deaf6ad373ea.jpg)
 ## Front-end
 
 React Native<br>
