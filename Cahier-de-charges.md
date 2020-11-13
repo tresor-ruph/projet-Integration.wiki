@@ -197,7 +197,15 @@ US9-Discuter par appel vidéo.<br>
 US10- Avoir un historique de mes demandes.<br>
 US11-Supprimer une demande de service saisie.
 
+### US10-Notation des utilisateurs
 
+_**rédigé par joachim sanglier**_
+
+En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répondu à ma demande de service ainsi que de laisser un commentaire afin d'orienter les autres utilisateurs.
+>Description :<br>
+-La notation se fera via un système d'étoiles (de 1 - médiocre à 5-très bien),
+-l'utilisateur n'aura pas la possibilité de noter des utilisateurs qui n'ont pas répondu à sa demande de services,
+-l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,
 
 
 ### <u>Contraintes du projet</u>
