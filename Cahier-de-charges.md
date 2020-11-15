@@ -91,7 +91,13 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 _**rédigé par Bouquoyoue Bilel**_
 
 >Description :<br>
-    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur (on pourra cliquer sur le nom de la personne afin d'être redirigé vers son profil). Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes.
+    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur (on pourra cliquer sur le nom de la personne afin d'être redirigé vers son profil). Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes.<br>
+
+Les routes pour demandes (API): <br>
+Toutes : http://localhost:3000/demande/all<br>
+Filtrer par code postal : http://localhost:3000/demandeCode/'LeCodePostal'/<br>
+Filtrer par catégorie de demande : http://localhost:3000/demandeCat/'LaCatégorie'/<br>
+Filtrer par catégorie et code postal : http://localhost:3000/demande/'LaCatégorie'/'LeCodePostal'<br>
 
 >Critère de validation:<br>
     Cette user story est considéré comme terminé si :<br>
