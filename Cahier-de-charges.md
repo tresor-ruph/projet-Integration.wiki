@@ -22,7 +22,7 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 * Application mobile
 * Base de données
 * Service de VOIP
-* Service de géolocalisation.
+
 
 ### <u>Fonctionnalités de la plateforme</u>
 
