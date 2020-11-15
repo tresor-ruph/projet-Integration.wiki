@@ -47,8 +47,6 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Route de l'API : 'http://localhost:8080/auth/' méthode : POST -->Création de l'utilisateur dans la table 'utilisateurs'<br>
 
 Critère de validation : L'utilisateur arrive à créer un compte (càd qu'il n'y a plus d'alerte qui s'affiche) et celui-ci est présent en DB.<br>
-Page d'accueil : <br>
-![page d'accueil](https://user-images.githubusercontent.com/56149268/98917083-3c634880-24cc-11eb-9087-4cc00a73c4e8.jpg)<br>
 Zones de texte : <br>
 ![Capture d'écrans_20201112-095821](https://user-images.githubusercontent.com/56149268/98918505-fb6c3380-24cd-11eb-8342-6c00ae2e0b5b.png)<br>
 Force du mot de passe et mot de passe caché : <br>
