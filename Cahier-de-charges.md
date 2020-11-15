@@ -89,7 +89,7 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 _**rédigé par Bouquoyoue Bilel**_
 
 >Description :<br>
-    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur (on pourra cliquer sur le nom de la personne afin d'être redirigé vers son profil). Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes.<br>
+    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur (on pourra cliquer sur la photo de la personne afin d'être redirigé vers son profil)(voir US 6). Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes (voir US 24).<br>
 
 Les routes pour demandes (API): <br>
 Toutes : http://localhost:3000/demande/all<br>
@@ -100,10 +100,10 @@ Filtrer par catégorie et code postal : http://localhost:3000/demande/'LaCatégo
 >Critère de validation:<br>
     Cette user story est considéré comme terminé si :<br>
        - L'utilisateur peut utiliser un catalogue regroupant les demandes <br>
-       - L'utilisateur peut trier les demandes selon leur type <br>
-       - L'utilisateur peut trier les demandes selon le code postal du demandeur <br>
+       - L'utilisateur peut filtrer les demandes selon leur type <br>
+       - L'utilisateur peut filtrer les demandes selon le code postal du demandeur <br>
        - L'utilisateur peut se redirigé vers le profil d'un demandeur <br>
-Tri :<br>
+Filtre:<br>
 ![unknown](https://user-images.githubusercontent.com/56070747/98916001-ef32a700-24ca-11eb-888e-f2d21b469256.png)<br>
 Demande :<br>
 ![unknown (1)](https://user-images.githubusercontent.com/56070747/98916340-58b2b580-24cb-11eb-9fcd-038d02d1b2a6.png)<br>
