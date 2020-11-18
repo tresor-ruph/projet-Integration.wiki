@@ -167,17 +167,18 @@ _**rédigé par Degives Florian**_
     Recover.
 
 - Un utilisateur ayant oublié son mot de passe doit avoir accès à une page permettant de réinitialiser son mot de passe.
-    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialiser.
-    - L'utilisateur devra ensuite rentrer sa réponse à sa question secrète ( préalablement entrée dans le formulaire 
-      d'inscription.
-    - L'utilisateur devra ensuite entrer son nouveau mot de passe et le confirmer.
+    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialisé.
+    - L'utilisateur devra ensuite rentrer sa réponse à sa question secrète (préalablement entrée dans le formulaire 
+      d'inscription).
+    - L'utilisateur devra entrer son nouveau mot de passe et le confirmer.
     - L'utilisateur pourra réinitialiser son mot de passe si la réponse secrète concorde avec celle rentrée lors de l'inscription, et que le mot de passe 
-      entré et celui de vérification sont similaires
+      entré et celui de vérification sont similaires.
+    - L'utilisateur aura une alerte de confirmation si la modification a bien été faite.
 
 >Critère de validation:<br>
 
 Cette user story sera considérée comme terminée lorsque:<br>
-     - Cette us sera terminée lorsqu'un utilisateur pourra réinitialiser son mot de passe.
+     - Lorsqu'un utilisateur pourra réinitialiser son mot de passe.
 
 >Les routes pour reinitmdp (API): <br>
 
