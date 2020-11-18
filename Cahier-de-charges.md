@@ -179,15 +179,9 @@ _**rédigé par Degives Florian**_
 Cette user story sera considérée comme terminée lorsque:<br>
      - Lorsqu'un utilisateur pourra réinitialiser son mot de passe.
 
->Les routes pour reinitmdp (API): <br>
-
-Cibler un utilisateur lors de l'entrée de l'adresse mail : http://localhost:3000/reinitmdpR/:mail <br>
-Récupération des données utilisateurs : http://localhost:3000/reinitmdpAll <br>
-Envoie des données lors de la modification du mot de passe : http://localhost:3000/reinitmdpU  <br>
-
 >Lien avec d'autres user stories : 
-US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.
-US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
+     - US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.
+     - US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
 
 
 
