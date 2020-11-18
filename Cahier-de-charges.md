@@ -161,6 +161,8 @@ _**rédigé par Patrick Tchoupe**_
 
 ### US7 - Réinitialisation de mot de passe
 
+_**rédigé par Degives Florian**_
+
     En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe si j'ai oublié celui-ci afin d'avoir de nouveau accès à mon compte Help- 
     Recover.
 
