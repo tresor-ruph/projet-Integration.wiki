@@ -179,7 +179,7 @@ _**rédigé par Degives Florian**_
 Cette user story sera considérée comme terminée lorsque:<br>
      - Lorsqu'un utilisateur pourra réinitialiser son mot de passe.
 
->Lien avec d'autres user stories : <br>
+Lien avec d'autres user stories : <br>
      - US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.<br>
      - US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
 
