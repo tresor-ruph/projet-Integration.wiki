@@ -40,7 +40,7 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères.<br>
     -L'email doit contenir '@' et '.' et doit contenir au moins 8 caractères.<br>
     -La date de naissance doit s'écrire sous le format "jj/mm/aaaa" (exemple: 20/02/2000).<br>
-    -La date obtenue sera modifiée avant d'être envoyée dans le fetch de type POST qui crée l'utilisateur dans la table 'utilisateurs'; la modification est la suivante : remplacer tous les '/' par ',' (afin de correspondre à la syntaxe imposée par la querry dans MySQL)
+    -La date obtenue sera modifiée avant d'être envoyée dans le fetch de type POST qui crée l'utilisateur dans la table 'utilisateurs'; la modification est la suivante : remplacer tous les '/' par ',' (afin de correspondre à la syntaxe imposée par la querry dans MySQL)<br>
     -Toutes les zones de textes sont obligatoires.<br>
     -Les zones de textes qui contiennent les infos sont centrées et alignées l’une à la suite de l’autre (donc une zone de texte par information).<br>
     -Le bouton de validation est aussi centré et situé après les zones de textes.<br>
