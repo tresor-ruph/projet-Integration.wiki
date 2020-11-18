@@ -158,13 +158,33 @@ _**rédigé par Patrick Tchoupe**_
     - L'utilisateur pourra modifier ses informations.<br>
     - L'utilisateur pourra enregistrer les modifications ou les annuler.
 
+### US7-- Réinitialiser mon mot de passe 
+
+_**rédigé par Degives Florian**_
+
+>Description :<br>
+    En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe si j'ai oublié celui-ci afin d'avoir de nouveau accès à mon compte Help- 
+    Recover.
+
+- Un utilisateur ayant oublié son mot de passe doit avoir accès à une page permettant de réinitialiser son mot de passe.
+    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialiser.
+    - L'utilisateur devra ensuite rentrer sa réponse à sa question secrète ( préalablement entrée dans le formulaire 
+      d'inscription.
+    - L'utilisateur devra ensuite entrer son nouveau mot de passe et le confirmer.
+    - L'utilisateur pourra réinitialiser son mot de passe si la réponse secrète concorde avec celle rentrée lors de l'inscription
+
+>Critère de validation:<br>
+
+Cette user story sera considérée comme terminée lorsque:<br>
+     - Cette us sera terminée lorsqu'un utilisateur pourra réinitialiser son mot de passe.
+
 
 ### US7 - Réinitialisation de mot de passe
 
 _**rédigé par Degives Florian**_
 
-
 >Description :<br>
+
 
 En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe si j'ai oublié celui-ci afin d'avoir de nouveau accès à mon compte Help- 
     Recover.
