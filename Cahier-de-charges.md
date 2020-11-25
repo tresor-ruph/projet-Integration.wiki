@@ -113,13 +113,22 @@ Demande :<br>
 
 **rédigé par Tekadam Tresor**
 >**_Description :<br><br>_**
-    - L'utilisateur peut accéder au salon de discussion de 2 manières. Soit depuis un Button "discussion" se trouvant sur le profil de la personne a contacter (user story 1) ou en cliquant sur le contact depuis le répertoire(user story 8).<br>
-    - Dans le salon de discussion l'utilisateur doit pouvoir saisir son message depuis une zone de texte et chaque message a une taille max de 200 caractères<br>
-    - Les messages envoyés doivent se trouver sur le coté droit de l'écran avec un fond bleu et ceux reçus du cote gauche avec un fond rouge<br>
-    - Le message du correspondant doit être accompagne pas ca photo de profil
-    - l'utilisateur pourra a chaque fois consulter les 20 derniers messages de la discussion ainsi que les dates et heures auxquelles ces messages ont été envoyé.<br>
-    - Nous utiliserons firebase comme serveur pour le salon de discussion et donc firestore nous servira de Base de donne. Firebase  s'intègre facilement avec des applications mobile surtout avec react native comme c'est dans notre cas. 
-    - Pour l'UI nous allons utiliser la librairie Gifted chat de react native. Gifted chat fournis une interface agréable avec la possibilité customiser celle ci a l'aide des props. 
+    - L'utilisateur peut accéder au salon de discussion de 2 manières. Soit depuis un Button "chat" se trouvant sur l'annonce de la personne a contacter (user story 1) ou en cliquant sur l'icône  de messagerie se trouvant sur le contact du concerné depuis le répertoire(user story 8).<br>
+    - Dans le salon de discussion l'utilisateur doit pouvoir saisir son message depuis une zone de texte et chaque message  à une taille max de 200 caractères<br>
+    - Les messages envoyés doivent se trouver sur le côté droit de l'écran avec un fond bleu et ceux reçus du côté gauche<br>
+    - Le message du correspondant doit être accompagné pas sa photo de profil
+    - l'utilisateur pourra à chaque fois consulter les 20 derniers messages de la discussion ainsi que les dates et heures auxquelles ces messages ont été envoyé.<br>
+    - Nous utiliserons [firebase](https://firebase.google.com/) comme serveur pour le salon de discussion et donc firestore nous servira de Base de données pour les messages. Mysql nous sera aussi utile pour stocker des informations complémentaires. Firebase  s'intègre facilement avec des applications mobiles surtout avec react native comme c'est dans notre cas.<br>
+    - Lorsque l'utilisateur A souhaite discuter avec l'utilisateur B, l'utilisateur A vas vérifier si un Channel de communication existe déjà entre les 2 utilisateurs. Ceci est fait grâce a une requête qui va juste récupérer l'id du channel depuis la bdd mysql. si le résultat de la requête est vide(le channel n'existe pas) alors l'utilisateur A crée un id et le met dans la bdd. Cette id sera utilise par l'utilisateur B pour savoir sur quelle channel il dois discuter.<br>
+    -sur base de l'id récupérer depuis la bdd un document est créer dans la bdd firestore et c'est dans celle ci que sera stocké tous les messages.<br>
+    -A ce stade, la structure de notre base de donne devrais ressembler a ca.<br>
+![Capture d’écran (113)](https://user-images.githubusercontent.com/52448401/100280372-60149d00-2f68-11eb-8f74-626a99a150fe.png)
+    -la méthode onSnapshot() fournis par l'api de firebase nous permettra d'écouter  la base de données et mettre à jour les informations à chaque modification. Ainsi ceci nous permettra de recevoir les messages sans avoir à rafraichir la page a chaque fois <br>
+    - Pour l'UI nous allons utiliser la librairie [react gifted chat](https://github.com/FaridSafi/react-native-gifted-chat) de react native. Gifted chat fournis une interface agréable avec la possibilité customiser celle ci.<br> 
+    - un booléen sera utilisé pour afficher la page d'erreur. celle-ci devra être a _true_(par défaut _false_) si il Ya une erreur du serveur et le rendus sera modifie en fonction de celle si).<br>
+**Api routes**<br>
+_ajouter un Channel a la BDD:_ [http://localhost:3000/chat/addroom](http://localhost:3000/chat/addroom)<br>
+_recuperer l'id du channe:_ [http://localhost:3000/chat//chat/:senderId/:recieverId/:verif](http://localhost:3000/chat//chat/:senderId/:recieverId/:verif)<br>
 
    
 
@@ -133,9 +142,12 @@ L'utilisateur reçoit juste une erreur "service non disponible" en rouge pour sp
 
 >_**Critère de validation:<br>**_
 Cette user story est considéré comme terminé si :<br>
-    - L'utilisateur peut envoyer un message et des images à la personne voulue.<br>
-    - L’utilisateur peut supprimer un message du salon de discussion.<br>
-    - L'utilisateur peut voir les 20 derniers messages de la discussion
+    - L'utilisateur peut envoyer un message à la personne voulue.<br>
+    - L'utilisateur peux voir les dates et heures auxquelles les messages ont été envoyés<br>
+    - L'utilisateur peut voir les 20 derniers messages de la discussion<br>
+    -L'utilisateur reçois le message "service non disponible" écris en rouge en cas d'erreur de connexion<br>
+    - Le design du chat est similaire a celle de l'image en dessus<br>
+
 
 
 ### US6-Avoir accès à mes informations afin de les modifier ou simplement consulter
