@@ -169,7 +169,12 @@ _**rédigé par Patrick Tchoupe**_
     Cette user story sera considérée comme terminée lorsque:<br>
     - L'utilisateur aura accès à ses données depuis l'onglet Profil.<br>
     - L'utilisateur pourra modifier ses informations.<br>
-    - L'utilisateur pourra enregistrer les modifications ou les annuler.
+    - L'utilisateur pourra enregistrer les modifications ou les annuler.<br>
+
+
+>Les routes utilisées pour cette user story : <br>
+-/users/:id  : renvoie les informations personnelles d'un utilisateur en particulier<br>
+-/updateData : modifie les informations personnelles d'un contact(Nom,prénom,adresse,code postal).<br>
 
 ### US7-- Réinitialiser mon mot de passe 
 
