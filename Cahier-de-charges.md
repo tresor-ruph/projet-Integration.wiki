@@ -179,19 +179,27 @@ _**rédigé par Degives Florian**_
     En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe car j'ai oublié celui-ci et je souhaite avoir de nouveau accès à mon compte Help-Recover.
 
 - Un utilisateur ayant oublié son mot de passe doit avoir accès à une page permettant de réinitialiser son mot de passe.
-    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialisé.
+    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialisé, si celle n'est 
+      n'est pas assignée à un compte utilisateur, l'utilisateur n'aura pas son e-mail validée donc il n'aura pas accès à la deuxième partie de la 
+      réinitialisation .
     - L'utilisateur devra ensuite rentrer sa réponse à sa question secrète (préalablement entrée dans le formulaire 
-      d'inscription).
-    - L'utilisateur devra entrer son nouveau mot de passe et le confirmer.
-    - L'utilisateur pourra réinitialiser son mot de passe si la réponse secrète concorde avec celle rentrée lors de l'inscription, et que le mot de passe 
-      entré et celui de vérification sont similaires.
+      d'inscription, voir US1*), si celle-ci ne correspond pas, le mot de passe ne sera pas réinitialisé.
+    - L'utilisateur devra entrer son nouveau mot de passe et le confirmer, celui-ci devra respecter les critères du Sign In (une majuscule, une 
+      minuscule, un chiffre et au minimum huit caractères).
+    - L'utilisateur pourra réinitialiser son mot de passe si la réponse secrète concorde avec celle rentrée lors de l'inscription, que le mot de passe 
+      entré et celui de vérification sont similaires et que le nouveau mot de passe respecte les conditions ci-dessus.
     - L'utilisateur aura une alerte de confirmation si la modification a bien été faite.
-    - Le mot de passe sera chiffré et ensuite modifié dans la base de donnée.
+    - Le mot de passe sera chiffré et ensuite modifié dans la base de données.
 
 >Critère de validation:<br>
 
 Cette user story sera considérée comme terminée lorsque:<br>
      - Lorsqu'un utilisateur pourra réinitialiser son mot de passe.
+     - Lorsqu'un utilisateur recevra un message d'erreur si son adresse e-mail est inconnue.
+     - Lorsqu'un utilisateur recevra un message d'erreur si sa réponse secrète est incorrecte.
+     - Lorsqu'un utilisateur recevra un message d'erreur si son nouveau mot de passe ne respecte pas les critères de validation.
+     - Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
+     - Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
 
 Lien avec d'autres user stories : <br>
      - US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.<br>
