@@ -90,7 +90,7 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 _**rédigé par Bouquoyoue Bilel**_
 
 >Description :<br>
-    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur (on pourra cliquer sur la photo de la personne afin d'être redirigé vers son profil)(voir US 6). Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes (voir US 24).<br>
+    En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur (on pourra cliquer sur la photo de la personne afin d'être redirigé vers son profil)(voir US 6). Toute ces informations sont stockées dans la table Demande de la base de données. Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes (voir US 24).<br>
 
 Les routes pour demandes (API): <br>
 Toutes : http://localhost:3000/demande/all<br>
