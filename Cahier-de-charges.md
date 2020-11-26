@@ -207,7 +207,9 @@ Cette user story sera considérée comme terminée lorsque:<br>
      - Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
 
 Les routes pour reinitmdp (API):
-     -
+     - Récupérer les informations d'un utilisateur : http://localhost:3000/reinitmdpR/'LeMail'
+     - Réinitialiser le mot de passe de l'utilisateur ciblé auparavant : "http://localhost:3000/reinitmdpU/"
+
 Lien avec d'autres user stories : <br>
      - US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.<br>
      - US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
