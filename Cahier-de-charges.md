@@ -225,9 +225,14 @@ _**rédigé par Perdaens Martin**_
 >Description :<br>
     En tant que personnes rendant un service, j’aimerais envoyer une notification pour avertir la personne demandant de l’aide qu'il a reçu un message de moi.<br>
     En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui m’aide m'a envoyé des messages.<br>
-    En tant qu'utilisateur utilisant l'application, j'aimerai savoir qui m'envoie un message, le contenu du message et quand il a été envoyé.<br><br>  
+    En tant qu'utilisateur utilisant l'application, j'aimerai savoir qui m'envoie un message, le contenu du message et quand il a été envoyé.<br><br>
+  
     Critère de validation:<br>
-    Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand ils recoivent une message d'une conversation avec les informations cité plus haut .<br> 
+    Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand ils recoivent une message d'une conversation avec les informations cité plus haut .<br>
+
+Lien avec d'autres user stories : <br>
+     - US1 : Pouvoir stocké le token expo push notification lors de l'inscription dans la table utilisateur.<br>
+     - US5 : Pouvoir récupérer le message qu'il envoie dans le tchat et l'envoyé à la personne cibler via la notification
 
 ### US9-Discuter par appel audio  
 
