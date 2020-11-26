@@ -179,9 +179,9 @@ _**rédigé par Degives Florian**_
     En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe car j'ai oublié celui-ci et je souhaite avoir de nouveau accès à mon compte Help-Recover.
 
 - Un utilisateur ayant oublié son mot de passe doit avoir accès à une page permettant de réinitialiser son mot de passe.
-    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialisé, si celle n'est 
-      n'est pas assignée à un compte utilisateur, l'utilisateur n'aura pas son e-mail validée donc il n'aura pas accès à la deuxième partie de la 
-      réinitialisation .
+    - L'utilisateur devra tout d'abord entrer son adresse e-mail afin d'identifier le compte dont le mot de passe doit être réinitialisé, si celle-ci 
+      n'est pas assignée à un compte utilisateur, l'utilisateur n'a pas accès à la deuxième partie 
+      de la réinitialisation .
     - L'utilisateur devra ensuite rentrer sa réponse à sa question secrète (préalablement entrée dans le formulaire 
       d'inscription, voir US1*), si celle-ci ne correspond pas, le mot de passe ne sera pas réinitialisé.
     - L'utilisateur devra entrer son nouveau mot de passe et le confirmer, celui-ci devra respecter les critères du Sign In (une majuscule, une 
