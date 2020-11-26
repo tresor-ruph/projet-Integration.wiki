@@ -185,6 +185,7 @@ _**rédigé par Degives Florian**_
     - L'utilisateur pourra réinitialiser son mot de passe si la réponse secrète concorde avec celle rentrée lors de l'inscription, et que le mot de passe 
       entré et celui de vérification sont similaires.
     - L'utilisateur aura une alerte de confirmation si la modification a bien été faite.
+    - Le mot de passe sera chiffré et ensuite modifié dans la base de donnée.
 
 >Critère de validation:<br>
 
