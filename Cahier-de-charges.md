@@ -255,9 +255,12 @@ _**rédigé par joachim sanglier**_
 
 En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répondu à ma demande de service ainsi que de laisser un commentaire afin d'orienter les autres utilisateurs.
 >Description :<br>
--La notation se fera via un système d'étoiles (de 1 - médiocre à 5-très bien),
--l'utilisateur n'aura pas la possibilité de noter des utilisateurs qui n'ont pas répondu à sa demande de services,
--l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,
+-La notation se fera uniquement après la clôture de la demande,<br> 
+-L'utilisateur peut décider de ne pas noter l'utilisateurs lui ayant rendu le service,<br>
+-La notation se fera via un système d'étoiles (de 1 - médiocre à 5  - très bien),<br>
+-l'utilisateur n'aura pas la possibilité de noter des utilisateurs qui n'ont pas répondu à sa demande de services,<br>
+-l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,<br>
+
 
 
 ### <u>Contraintes du projet</u>
