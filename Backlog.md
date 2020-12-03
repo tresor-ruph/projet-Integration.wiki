@@ -7,7 +7,7 @@
 _**Rédigée par Fantuzzi Sébastien**_<br>
     -Un bouton “Inscrivez-vous” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “s'inscrire”.<br>
     -Les informations nécessaires seront le nom, prénom, date de naissance, adresse mail et adresse.<br>
-    -Le mot de passe doit avoir minimum 8 caractères dont une majuscule et un chiffre.<br>
+    -Le mot de passe doit avoir minimum 8 caractères dont au moins une minuscule, une majuscule et un chiffre.<br>
     -Il y a une barre qui indique la force du mot de passe.
     -Il y a une répétition du mot de passe pour la confirmation.<br>
     -Il y a un switch qui permet de dévoiler/recacher le mot de passe (ainsi que celui répété).<br>
