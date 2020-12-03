@@ -8,7 +8,7 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Un bouton “Inscrivez-vous” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “s'inscrire”.<br>
     -Les informations nécessaires seront le nom, prénom, date de naissance, adresse mail et adresse.<br>
     -Le mot de passe doit avoir minimum 8 caractères dont au moins une minuscule, une majuscule et un chiffre.<br>
-    -Il y a une barre qui indique la force du mot de passe.
+    -Il y a une barre qui indique la force du mot de passe.<br>
     -En dessous de la barre, il y a un label qui indique, sous forme de mots, la force du mot de passe. Voici les labels ordonnés du "moins sécurisé" au 
      "plus sécurisé" : "Trop court", "Il faut au moins 1 chiffre, 1 lettre majuscule et 1 lettre minuscule !", "Il faut au moins 1 lettre minuscule, 1 
      lettre majuscule et 1 chiffre !", "Mot de passe valide".
