@@ -180,21 +180,21 @@ _**rédigé par Degives Florian**_
 >Critère de validation:<br>
 
 Cette user story sera considérée comme terminée lorsque:<br>
-     - Lorsqu'un utilisateur pourra réinitialiser son mot de passe.
-     - Lorsqu'un utilisateur recevra un message d'erreur si son adresse e-mail est inconnue.
-     - Lorsqu'un utilisateur recevra un message d'erreur si sa réponse secrète est incorrecte.
-     - Lorsqu'un utilisateur recevra un message d'erreur si son nouveau mot de passe ne respecte pas les critères de validation.
-     - Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
-     - Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
+     * Lorsqu'un utilisateur pourra réinitialiser son mot de passe.
+     * Lorsqu'un utilisateur recevra un message d'erreur si son adresse e-mail est inconnue.
+     * Lorsqu'un utilisateur recevra un message d'erreur si sa réponse secrète est incorrecte.
+     * Lorsqu'un utilisateur recevra un message d'erreur si son nouveau mot de passe ne respecte pas les critères de validation.
+     * Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
+     * Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
 
 Les routes pour reinitmdp (API):
-     - Récupération des données de tous les utilisateurs : http://localhost:3000/reinitmdpAll/
-     - Récupérer les informations d'un utilisateur : http://localhost:3000/reinitmdpR/'LeMail'/
-     - Réinitialiser le mot de passe de l'utilisateur ciblé auparavant : "http://localhost:3000/reinitmdpU/"
+     * Récupération des données de tous les utilisateurs : http://localhost:3000/reinitmdpAll/
+     * Récupérer les informations d'un utilisateur : http://localhost:3000/reinitmdpR/'LeMail'/
+     * Réinitialiser le mot de passe de l'utilisateur ciblé auparavant : "http://localhost:3000/reinitmdpU/"
 
 Lien avec d'autres user stories : <br>
-     - US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.<br>
-     - US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
+     * US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.<br>
+     * US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
 
 
 
