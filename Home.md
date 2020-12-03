@@ -1,5 +1,3 @@
-## Wiki pour le projet d'intégration Groupe 4
-
 # Help Recover
 
 ##  Description du problème résolu par ce projet
@@ -25,6 +23,23 @@ Bien que l'idée du projet soit née de la situation sanitaire actuelle, nous av
 
     2.2 <u>Discussion de groupe</u> : Les utilisateurs pourront créer des groupes de discussion en y ajoutant plusieurs contacts, toujours dans le but de se sentir moins isoler (groupes d'amis,groupes de famille par exemple).
 
+Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non exhaustive ) :
+     
+* Application mobile
+* Base de données
+* Service de VOIP
+
 ## Schèma explicatif du projet
 
 {insert the image here}
+
+
+
+### <u>Membres du groupe</u> 
+* **_Tresor Tekadam_**
+* **_Joachim Sanglier_**
+* **_Patrick Tchoupe_**
+* **_Martin Perdaens_**
+* **_Bilel Bouquoyoue_**
+* **_Sébastien Fantuzzi_**
+* **_Florian Degives_**
