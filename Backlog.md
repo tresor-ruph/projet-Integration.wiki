@@ -1,30 +1,4 @@
-## Projet : Help Recover (Plateforme d’entraide pour personnes dans le besoin)
-
-### <u>Membres du groupe</u> 
-* **_Tresor Tekadam_**
-* **_Joachim Sanglier_**
-* **_Patrick Tchoupe_**
-* **_Martin Perdaens_**
-* **_Bilel Bouquoyoue_**
-* **_Sébastien Fantuzzi_**
-* **_Florian Degives_**
-
-### <u>Description générale du projet</u>
-
-### <u>Objectifs du projet</u>
-
-L'objectif de ce projet est de créer une plateforme permettant d'aider des personnes ayant besoin d'un service mais ne pouvant pas le réaliser pour des raisons quelconque ( personnes confinées, mobilité réduite …).
-
-Une plateforme permettant de mettre ceux-ci en contact avec d'autres personnes prête à leur apporter leur aide. L'aide apportée par les utilisateurs de la plateforme n'est pas rémunéré, mais si la personne qui a besoin d'une aide souhaite rémunérer la personne qui lui a rendu service, les modalités de rémunération se feront entre tiers et les transactions se feront hors de l'application.
-
-Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non exhaustive ) :
-     
-* Application mobile
-* Base de données
-* Service de VOIP
-
-
-### <u>Fonctionnalités de la plateforme</u>
+### <u>Différentes user stories détaillées</u>
 
 
 ### US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce à mes informations. Voici les détails de ce que je veux :
@@ -151,11 +125,11 @@ Cette user story est considéré comme terminé si :<br>
 
 
 
-### US6-Avoir accès à mes informations afin de les modifier ou simplement consulter
+### US6-Avoir accès à mes informations afin de les modifier ou simplement  les consulter
 
 _**rédigé par Patrick Tchoupe**_
 
->Description :<br>
+><u>Description</u> :<br><br>
     - L'utilisateur accède à ses informations personnelles en cliquant sur le bouton Profil.<br>
     - L'utilisateur consulte ses informations.<br>
     ![Capture d’écran (97)](https://firebasestorage.googleapis.com/v0/b/helper1348.appspot.com/o/p1.PNG?alt=media&token=7dac7854-e761-4238-8ff5-2f27eb420fed)<br>
@@ -165,16 +139,17 @@ _**rédigé par Patrick Tchoupe**_
     - L'utilisateur pourra annuler les modifications faites en cliquant sur le bouton Annuler.<br>
     ![Capture d’écran (97)](https://firebasestorage.googleapis.com/v0/b/helper1348.appspot.com/o/save.PNG?alt=media&token=7988949a-5008-42ba-a35e-fa9b3dc4c3df)
 
->Critère de validation:<br>
+><u>Technical Task pour cette user story</u>: <br><br>
+-La requête API /users/:id  : récupération des informations personnelles de l'utilisateur ayant l'identifiant {id} utilisateur <br>
+-la requête API /updateData : modifie les informations personnelles d'un utilisateur(Nom, prénom, adresse, code postal).<br>
+-Le stockage de l'image de profil sur firebase et la récupération du lien de téléchargement de celle-ci pour la stocker dans notre base de données.
+
+><u>Critère de validation</u>:<br><br>
     Cette user story sera considérée comme terminée lorsque:<br>
-    - L'utilisateur aura accès à ses données depuis l'onglet Profil.<br>
-    - L'utilisateur pourra modifier ses informations.<br>
-    - L'utilisateur pourra enregistrer les modifications ou les annuler.<br>
+    ✅ L'utilisateur aura accès à ses données depuis l'onglet Profil.<br>
+    ✅ L'utilisateur pourra modifier ses informations.<br>
+    ✅ L'utilisateur pourra enregistrer les modifications ou les annuler.<br>
 
-
->Les routes utilisées pour cette user story : <br>
--/users/:id  : renvoie les informations personnelles d'un utilisateur en particulier<br>
--/updateData : modifie les informations personnelles d'un contact(Nom,prénom,adresse,code postal).<br>
 
 ### US7-- Réinitialiser mon mot de passe 
 
@@ -273,14 +248,13 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 
     Technologies à utiliser : Nous travaillerons avec React js en front-end et Node js en back-end et pour la Base de données nous utiliserons MySQL.
 
-    Le site doit être compatible avec l'ensemble des navigateurs standards : Google Chrome, Androïde, Mozilla Firefox, Internet Explorer, Safari & Opera.
+    L'application sera exclusivement déployée sur Android.
  
 ### <u>Planning</u>
 
 Le projet sera ensuite découpé en 3 phases :
 
-* Phase de prototypage (14 jours environ) : Construction des maquettes, validation des choix d'architectures et de technologies.
-* Phase de développement du pilote (50 jours environ) : Développement de l'ensemble des fonctionnalités, intégration des maquettes. . Phase de test(3 jours) :Test unitaires
-* Phase de déploiement (20 jours environ) : Hébergement du site et mise en production.
-
-
+* Phase de prototypage (10 jours environ) : Construction des maquettes, validation des choix d'architectures et de technologies.
+* Phase de développement du pilote (65 jours environ) : Développement de l'ensemble des fonctionnalités, intégration des maquettes. . 
+* Phase de test entiers (5 jours) :Test unitaires
+* Phase de déploiement (10 jours environ) : Mise en production de l'application.
