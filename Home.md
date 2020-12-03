@@ -7,7 +7,7 @@ Avec la crise sanitaire et les différentes mesures qui ont suivies pour la limi
 
 ## Solutions proposées
 
-Bien que l'idée du projet soit née de la situation sanitaire actuelle, nous avons jugez nécessaire d'implémenter une solution qui pourra être utile même après la crise sanitaire( en espérant qu'elle se termine !).
+Bien que l'idée du projet soit née de la situation sanitaire actuelle, nous avons jugez nécessaire d'implémenter une solution qui pourra être utile même après la crise sanitaire( en espérant qu'elle se termine :sweat_smile:).
 
 1. Une plateforme d'entraide (application mobile)
 
