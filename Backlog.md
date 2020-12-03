@@ -9,7 +9,9 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Les informations nécessaires seront le nom, prénom, date de naissance, adresse mail et adresse.<br>
     -Le mot de passe doit avoir minimum 8 caractères dont au moins une minuscule, une majuscule et un chiffre.<br>
     -Il y a une barre qui indique la force du mot de passe.
-    -En dessous de la barre, il y a un label qui indique, sous forme de mots, la force du mot de passe. Voici les labels ordonnés du "moins sécurisé" au "plus sécurisé" : "Trop court", "Il faut au moins 1 chiffre, 1 lettre majuscule et 1 lettre minuscule !", "Il faut au moins 1 lettre minuscule, 1 lettre majuscule et 1 chiffre !", "Mot de passe valide".
+    -En dessous de la barre, il y a un label qui indique, sous forme de mots, la force du mot de passe. Voici les labels ordonnés du "moins sécurisé" au 
+     "plus sécurisé" : "Trop court", "Il faut au moins 1 chiffre, 1 lettre majuscule et 1 lettre minuscule !", "Il faut au moins 1 lettre minuscule, 1 
+     lettre majuscule et 1 chiffre !", "Mot de passe valide".
     -Il y a une répétition du mot de passe pour la confirmation.<br>
     -Il y a un switch qui permet de dévoiler/recacher le mot de passe (ainsi que celui répété).<br>
     -Les zones de textes pour le nom, prénom, adresse mail et adresse seront limitées à 50 caractères.<br>
