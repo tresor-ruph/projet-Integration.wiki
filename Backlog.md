@@ -27,7 +27,7 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
 Critère de validation : <br>
 -Une alerte s'affiche lorsque l'utilisateur essaye de créer un compte avec un champ rempli incorrectement<br>
 -L'utilisateur arrive à créer un compte et celui-ci est présent en DB.<br>
--L'utilisateur est redirigé vers la page informant de la réussite de l'inscription après qu'il ait cliqué sur le bouton "s'inscrire".<br>
+-L'utilisateur est redirigé vers la page informant de la réussite de l'inscription après qu'il ait cliqué sur le bouton "s'inscrire".<br> <br>
 Indication de la présence d'une erreur sous forme d'alerte : <br>
 ![Capture d'écrans_20201112-095821](https://user-images.githubusercontent.com/56149268/98918505-fb6c3380-24cd-11eb-8342-6c00ae2e0b5b.png)<br>
 Force du mot de passe et mot de passe caché : <br>
