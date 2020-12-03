@@ -148,7 +148,10 @@ _**rédigé par Patrick Tchoupe**_
 ><u>Technical Task pour cette user story</u>: <br><br>
 -La requête API /users/:id  : récupération des informations personnelles de l'utilisateur ayant l'identifiant {id} utilisateur <br>
 -la requête API /updateData : modifie les informations personnelles d'un utilisateur(Nom, prénom, adresse, code postal).<br>
--Le stockage de l'image de profil sur firebase et la récupération du lien de téléchargement de celle-ci pour la stocker dans notre base de données.
+-Le stockage de l'image de profil sur firebase et la récupération du lien de téléchargement de celle-ci pour la stocker dans notre base de données.<br>
+-Avoir uen photo de profil par défaut en cas d'absence de photo.<br>
+-Pouvoir supprimer sa photo de profil.<br>
+-Avoir un spinner sur la page en attendant le chargement des informations de l'utilisateur.<br>
 
 ><u>Critère de validation</u>:<br><br>
     Cette user story sera considérée comme terminée lorsque:<br>
@@ -229,6 +232,7 @@ _**rédigé par joachim sanglier**_
 US9-Discuter par appel vidéo.<br>
 US10- Avoir un historique de mes demandes.<br>
 US11-Supprimer une demande de service saisie.
+US12- Avoir accès au profil d'un utilisateur qui fait une demande.
 
 ### US10-Notation des utilisateurs
 
