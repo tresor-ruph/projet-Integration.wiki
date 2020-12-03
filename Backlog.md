@@ -21,7 +21,7 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Toutes les zones de textes sont obligatoires.<br>
     -Les zones de textes qui contiennent les infos sont centrées et alignées l’une à la suite de l’autre (donc une zone de texte par information).<br>
     -Le bouton de validation est aussi centré et situé après les zones de textes.<br>
-    -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes et que le fetch s'est correctement effectué, on est redirigé vers une page nous informant de la réussite de l'inscription(= utilisateur présent dans la base de donnée) et indiquant qu'il faut confirmer l'inscription via l'email reçu(=>US 26). La page contient aussi un bouton "se connecter" qui redirige vers la page d'accueil. Si une zone de texte est remplie incorrectement ou que le fetch échoue, un message adéquat s’affiche sous forme d'alerte et l'utilisateur n'est pas redirigé.<br>
+    -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes et que le fetch s'est correctement effectué, on est redirigé vers une page nous informant de la réussite de l'inscription(= utilisateur présent dans la base de donnée) et indiquant qu'il faut confirmer l'inscription via l'email reçu(=>US 26). La page contient aussi un bouton "se connecter" qui redirige vers la page d'accueil contenant un bouton "Connectez-vous"(=>US 2). Si une zone de texte est remplie incorrectement ou que le fetch échoue, un message adéquat s’affiche sous forme d'alerte et l'utilisateur n'est pas redirigé.<br>
     -Route de l'API : 'http://localhost:8080/auth/' méthode : POST -->Création de l'utilisateur dans la table 'utilisateurs'<br>
 
 Critère de validation : <br>
