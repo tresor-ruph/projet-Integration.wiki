@@ -188,6 +188,7 @@ Cette user story sera considérée comme terminée lorsque:<br>
      - Lorsqu'un utilisateur recevra un message d'erreur si le mot de passe et sa confirmation ne correspondent pas.
 
 Les routes pour reinitmdp (API):
+
      - Récupération des données de tous les utilisateurs : http://localhost:3000/reinitmdpAll/
      - Récupérer les informations d'un utilisateur : http://localhost:3000/reinitmdpR/'LeMail'/
      - Réinitialiser le mot de passe de l'utilisateur ciblé auparavant : "http://localhost:3000/reinitmdpU/"
