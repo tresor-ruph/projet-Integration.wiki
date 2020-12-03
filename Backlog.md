@@ -235,6 +235,8 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 >Description :<br>
 -La notation se fera uniquement après la clôture de la demande,<br> 
 -L'utilisateur peut décider de ne pas noter l'utilisateurs lui ayant rendu le service,<br>
+![nottt](https://user-images.githubusercontent.com/56150685/100992317-5389d900-3554-11eb-8cb2-2faca8bdff81.PNG)
+<br>
 -La notation se fera via un système d'étoiles (de 1 - médiocre à 5  - très bien),<br>
 ![notation](https://user-images.githubusercontent.com/56150685/100992131-1887a580-3554-11eb-9c7c-8127f867e095.PNG)
 <br>
