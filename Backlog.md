@@ -35,7 +35,7 @@ Force du mot de passe et mot de passe caché : <br>
 Force du mot de passe et mot de passe visible : <br>
 ![passmeter vert-mdp visible](https://user-images.githubusercontent.com/56149268/98920268-32dbdf80-24d0-11eb-9770-86285d82198b.jpg)<br>
 Page d'inscription réussie : <br>
-![inscription reussie](https://user-images.githubusercontent.com/56149268/98921611-cb269400-24d1-11eb-8856-0653ec421366.jpg)<br>
+![succes](https://user-images.githubusercontent.com/56149268/100998453-d5313500-355b-11eb-80c5-656e62cfd0d0.jpg)<br>
 
 
 
