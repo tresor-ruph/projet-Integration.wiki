@@ -21,7 +21,10 @@ _**Rédigée par Fantuzzi Sébastien**_<br>
     -Lorsqu’on clique sur le bouton de validation et que toutes les zones de textes sont remplies et correctes et que le fetch s'est correctement effectué, on est redirigé vers une page nous informant de la réussite de l'inscription et qui contient un bouton "se connecter" qui redirige vers la page d'accueil. Si une zone de texte est remplie incorrectement ou que le fetch échoue, un message adéquat s’affiche sous forme d'alerte et l'utilisateur n'est pas redirigé.<br>
     -Route de l'API : 'http://localhost:8080/auth/' méthode : POST -->Création de l'utilisateur dans la table 'utilisateurs'<br>
 
-Critère de validation : L'utilisateur arrive à créer un compte (càd qu'il n'y a plus d'alerte qui s'affiche) et celui-ci est présent en DB.<br>
+Critère de validation : <br>
+-Une alerte s'affiche lorsque l'utilisateur essaye de créer un compte avec un champ rempli incorrectement<br>
+-L'utilisateur est redirigé vers la page informant de la réussite de l'inscription <br>
+-L'utilisateur arrive à créer un compte et celui-ci est présent en DB.<br>
 Zones de texte : <br>
 ![Capture d'écrans_20201112-095821](https://user-images.githubusercontent.com/56149268/98918505-fb6c3380-24cd-11eb-8342-6c00ae2e0b5b.png)<br>
 Force du mot de passe et mot de passe caché : <br>
