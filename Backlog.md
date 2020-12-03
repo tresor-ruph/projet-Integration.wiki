@@ -153,8 +153,8 @@ _**rédigé par Patrick Tchoupe**_
 -Pouvoir supprimer sa photo de profil.<br>
 
 ><u>Gestion des cas d'erreurs</u>: <br><br>
--Avoir un spinner sur la page en attendant le chargement des informations de l'utilisateur.<br>
--L'utilisateur aura un message d'erreur s'il n'est pas connecté à internet.<br>
+:warning: Avoir un spinner sur la page en attendant le chargement des informations de l'utilisateur.<br>
+:warning: L'utilisateur aura un message d'erreur s'il n'est pas connecté à internet.<br>
 
 ><u>Critère de validation</u>:<br><br>
     Cette user story sera considérée comme terminée lorsque:<br>
