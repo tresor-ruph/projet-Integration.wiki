@@ -260,7 +260,8 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 -l'utilisateur n'aura pas la possibilité de noter des utilisateurs qui n'ont pas répondu à sa demande de services,<br>
 -l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,<br>
 
-
+### US 26-Recevoir un email de confirmation pr valider l'inscription
+### US27-L'utilisateur doit pouvoir supprimer son compte
 
 ### <u>Contraintes du projet</u>
 
