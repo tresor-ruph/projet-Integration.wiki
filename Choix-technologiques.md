@@ -25,4 +25,4 @@ MySQL : Base de données.
 * Firebase : fournis énormément de service et s'intègre bien avec react(conçus a la base pour les appli mobile)
 * Heroku : Pour le déploiement de nos services (fiable et rapide)
 * WebRTC: Pour la VOIP(open source avec une grande communauté derrière) 
-* Postman: test de notre API (fait le travail donc pas nécessaire d'aller chercher Alleur) 
+* Postman: test de notre API 
