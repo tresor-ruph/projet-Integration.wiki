@@ -149,7 +149,7 @@ _**rédigé par Patrick Tchoupe**_
 -La requête API /users/:id  : récupération des informations personnelles de l'utilisateur ayant l'identifiant {id} utilisateur <br>
 -la requête API /updateData : modifie les informations personnelles d'un utilisateur(Nom, prénom, adresse, code postal).<br>
 -Le stockage de l'image de profil sur firebase et la récupération du lien de téléchargement de celle-ci pour la stocker dans notre base de données.<br>
--Avoir uen photo de profil par défaut en cas d'absence de photo.<br>
+-Avoir une photo de profil par défaut en cas d'absence de photo.<br>
 -Pouvoir supprimer sa photo de profil.<br>
 
 ><u>Gestion des cas d'erreurs</u>: <br><br>
