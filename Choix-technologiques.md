@@ -26,3 +26,4 @@ MySQL : Base de données.
 * Heroku : Pour le déploiement de nos services (fiable et rapide)
 * WebRTC: Pour la VOIP(open source avec une grande communauté derrière) 
 * Postman: test de notre API 
+
