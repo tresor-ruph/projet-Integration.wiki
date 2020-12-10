@@ -227,11 +227,10 @@ _**rédigé par Perdaens Martin**_
      - US1 : Pouvoir stocké le token expo push notification lors de l'inscription dans la table utilisateur.<br>
      - US5 : Pouvoir récupérer le message qu'il envoie dans le tchat et l'envoyé à la personne cibler via la notification
 
-US9-Discuter par appel audio  
+
 US9-Discuter par appel vidéo.<br>
 US10- Avoir un historique de mes demandes.<br>
-US11-Supprimer une demande de service saisie.
-US12- Avoir accès au profil d'un utilisateur qui fait une demande.
+
 
 ### US10-Notation des utilisateurs
 
@@ -250,7 +249,25 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 <br>
 -l'utilisateur n'aura pas la possibilité de noter des utilisateurs qui n'ont pas répondu à sa demande de services,<br>
 -l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,<br>
-
+### US11-Supprimer une demande de service saisie.
+### US-11 Supprimer un contacts
+### US12- Avoir accès au profil d'un utilisateur qui fait une demande.
+### US15 - Discussion appel vidéo et audio
+### US15.1 Discussion video
+### US15.2 Discussion audio uniquement
+### US15.3 recevoir les appels si l'app est en arrière plan
+### US15.4 ajout ringstone
+### US16- Historique de demande
+### US18.1 : Affichage question secrète après test email
+### US18.2- Récupération de mot de passe
+### US18.3- Chiffrement mot de passe
+### US19-creer des groupes
+### US-20-suprimer un groupe
+### US21- ajouter un membre au group
+### US22- quitter le group
+### US23-retirer un membre du group
+### US24- Gerer ses demandes
+### US25-Consulter le profil de l'utilisateur qui fait une demande
 ### US 26-Recevoir un email de confirmation pr valider l'inscription
 ### US27-L'utilisateur doit pouvoir supprimer son compte
 
