@@ -29,7 +29,7 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 * Base de données
 * Service de VOIP
 
-
+Le lien vers les rétrospectives réalisées : https://docs.google.com/document/d/1I42HCmyKUIMDsAdwnJfS0DspSOhTSOoubiLPxwerH1A/edit?usp=sharing
 
 ### <u>Membres du groupe</u> 
 * **_Tresor Tekadam_**
