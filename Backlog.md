@@ -202,12 +202,6 @@ Lien avec d'autres user stories : <br>
      - US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.<br>
      - US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
 
-Sous-US : <br>
-          - US7.2 : Récupération du mot de passe <br>
-          - US7.3 : Chiffrement du mot de passe
-
-
-
 
 ### US8-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
 
