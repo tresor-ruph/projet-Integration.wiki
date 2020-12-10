@@ -218,7 +218,11 @@ _**rédigé par Perdaens Martin**_
     -En tant que personnes rendant un service, j’aimerais envoyer une notification pour avertir la personne demandant de l’aide qu'il a reçu un message de moi.<br>
     -En tant que personne demandant de l’aide, j’aimerai recevoir des notification pour savoir quand la personnes qui m’aide m'a envoyé des messages.<br>
     -En tant qu'utilisateur utilisant l'application, j'aimerai savoir qui m'envoie un message, le contenu du message et quand il a été envoyé.<br><br>
-  
+
+>Les routes pour notification (API):<br>
+    - Envoyer le token notification : http://localhost:3000/auth/<br>
+    - Récupérer le nom d'utilisateur et le token : http://localhost:3000/chat/<br>
+
 >Critère de validation:<br>
     -Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand ils recoivent une message d'une conversation avec les 
     informations cité plus haut .
