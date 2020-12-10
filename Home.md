@@ -29,7 +29,7 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 * Base de données
 * Service de VOIP
 
-Linter utilisé : eslint
+Linter utilisé : eslint et prettier
 
 
 ### <u>Membres du groupe</u> 
