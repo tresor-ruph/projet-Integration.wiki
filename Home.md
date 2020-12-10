@@ -6,7 +6,7 @@ Liste des pages à remplir/améliorer sur ce wiki (faites le bordel !!!!)
 - [ ] [Aspects sécuritaires](https://github.com/tresor-ruph/projet-Integration/wiki/Aspects-s%C3%A9curit%C3%A9)
 - [ ] Sprint Review
 - [ ] Utilisation Git
-- [ ] Linter
+- [ ] Bonnes pratiques
 - [ ] [Déontologie et RSE](https://github.com/tresor-ruph/projet-Integration/wiki/D%C3%A9ontologie-et-RSE)
 - [ ] Configuration Serveur
 - [ ] Tests
