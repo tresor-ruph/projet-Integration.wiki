@@ -11,7 +11,6 @@ Liste des pages à remplir/améliorer sur ce wiki (faites le bordel !!!!)
 - [ ] Configuration Serveur
 - [ ] Tests
 - [ ] [Gestion de projet](https://github.com/tresor-ruph/projet-Integration/wiki/Gestion-de-projet-avanc%C3%A9e)
-- [ ] RGPD
 - [ ] [Métriques](https://github.com/tresor-ruph/projet-Integration/wiki/M%C3%A9triques)
 - [ ] [Références](https://github.com/tresor-ruph/projet-Integration/wiki/R%C3%A9f%C3%A9rences)
 
