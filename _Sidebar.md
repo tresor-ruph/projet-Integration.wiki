@@ -18,8 +18,6 @@ _________
 _________
 [Documentation API](https://github.com/tresor-ruph/projet-Integration/wiki/documentation-API)
 _________
-[Etat d'avancement](https://github.com/tresor-ruph/projet-Integration/wiki/Etat-d'avancement)
-_________
 [Evaluation](https://github.com/tresor-ruph/projet-Integration/wiki/Evaluation)
 _________
 [Gestion de projet](https://github.com/tresor-ruph/projet-Integration/wiki/Gestion-de-projet-avanc%C3%A9e)
@@ -33,6 +31,8 @@ _________
 [Références](https://github.com/tresor-ruph/projet-Integration/wiki/R%C3%A9f%C3%A9rences)
 _________
 [Tests](https://github.com/tresor-ruph/projet-Integration/wiki/tests)
+_________
+[Sprint Review](https://github.com/tresor-ruph/projet-Integration/wiki/Etat-d'avancement)
 _________
 [Workflow Git](https://github.com/tresor-ruph/projet-Integration/wiki/Workflow-Git)
 _________
