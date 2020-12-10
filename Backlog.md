@@ -227,16 +227,7 @@ _**rédigé par Perdaens Martin**_
      - US1 : Pouvoir stocké le token expo push notification lors de l'inscription dans la table utilisateur.<br>
      - US5 : Pouvoir récupérer le message qu'il envoie dans le tchat et l'envoyé à la personne cibler via la notification
 
-### US9-Discuter par appel audio  
-
-_**rédigé par joachim sanglier**_
-
->Description :<br>
-     Si l’appel n'aboutit pas (le correspondant n’est pas en ligne) j’aimerais pouvoir laisser un Voice mail et de pouvoir consulter à mon tour les Voice mails laisse par d’autres utilisateurs.
-
->Critère de validation:<br>
-    {mettre les critères de validation pour ta US ici}
-
+US9-Discuter par appel audio  
 US9-Discuter par appel vidéo.<br>
 US10- Avoir un historique de mes demandes.<br>
 US11-Supprimer une demande de service saisie.
