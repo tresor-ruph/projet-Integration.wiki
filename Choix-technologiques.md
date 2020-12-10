@@ -10,9 +10,6 @@ Notre choix s'est porté sur React Native pour le front end de notre plateforme 
 *  Plusieurs packages au sein de la communauté nous permettant de réduire la charge de travail. 
 
 
-
-
-
 NodeJS(Express): Backend
 
 Notre choix s'est porté sur Node JS pour des raisons suivantes:<br>
@@ -24,3 +21,8 @@ Notre choix s'est porté sur Node JS pour des raisons suivantes:<br>
 
 MySQL : Base de données.
 >Le principal critère de sélection de MySQL comme base de données pour notre projet est la familiarité que nous avons avec celui-ci. Mais, nous avons aussi d'autres critères de sélection tels que sa facilité d'utilisation, sa rapidité compte tenu de la taille de notre application, sa  gratuité et surtout sa sécurité.
+
+* Firebase : fournis énormément de service et s'intègre bien avec react(conçus a la base pour les appli mobile)
+* Heroku : Pour le déploiement de nos services (fiable et rapide)
+* WebRTC: Pour la VOIP(open source avec une grande communauté derrière) 
+* Postman: test de notre API (fait le travail donc pas nécessaire d'aller chercher Alleur) 
