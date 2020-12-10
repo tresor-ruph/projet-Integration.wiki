@@ -21,8 +21,7 @@
 # Taches les plus difficiles 
 
 * Voip( configuration du webrtc et des serveur stun et turn)
-* messagerie 
-* //a completer demain
+* messagerie (A été particulièrement difficile étant donne que on devais gérer les discussions de group et individuel)
 
 
 
