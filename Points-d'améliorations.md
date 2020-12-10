@@ -7,7 +7,7 @@
 * Partager des images dans le salon de discussion
 * Supprimer un message du salon de discussion
 * supprimer les conversation récentes
-* le design de l'app
+* Le design de l'app
 
 
 # Bugs a corriger
