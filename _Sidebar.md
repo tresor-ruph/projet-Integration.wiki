@@ -2,7 +2,7 @@
 _________
 [Aspects juridiques](https://github.com/tresor-ruph/projet-Integration/wiki/Aspect-juridique)
 _________
-[Aspects sécurité](https://github.com/tresor-ruph/projet-Integration/wiki/Aspects-s%C3%A9curit%C3%A9)
+[Aspects sécurités](https://github.com/tresor-ruph/projet-Integration/wiki/Aspects-s%C3%A9curit%C3%A9)
 _________
 [Backlog](https://github.com/tresor-ruph/projet-Integration/wiki/Backlog)
 _________
