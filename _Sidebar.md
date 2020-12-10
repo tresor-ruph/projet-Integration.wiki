@@ -8,7 +8,7 @@ Description du projet
 _________
 Diagramme de base de données
 _________
-documentation API
+Documentation API
 _________
 Etat d'avancement
 _________
@@ -16,5 +16,5 @@ Liens utiles
 _________
 Points d'améliorations
 _________
-tests
+Tests
 _________
