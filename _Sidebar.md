@@ -6,6 +6,8 @@ _________
 _________
 [Backlog](https://github.com/tresor-ruph/projet-Integration/wiki/Backlog)
 _________
+[Bonnes pratiques](https://github.com/tresor-ruph/projet-Integration/wiki/Bonnes-pratiques)
+_________
 [Choix technologiques](https://github.com/tresor-ruph/projet-Integration/wiki/Choix-technologiques)
 _________
 [Description du projet](https://github.com/tresor-ruph/projet-Integration/wiki/Description-du-projet)
