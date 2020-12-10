@@ -29,10 +29,6 @@ Il s'agira donc d'une plateforme intégrant les éléments suivants (liste non e
 * Base de données
 * Service de VOIP
 
-## Schèma explicatif du projet
-
-{insert the image here}
-
 
 
 ### <u>Membres du groupe</u> 
