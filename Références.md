@@ -7,6 +7,9 @@ https://jwt.io/		<br>
 https://stackoverflow.com/	<br>
 https://docs.expo.io/	<br>
 https://nodemailer.com/about/	<br>
+https://developer.mozilla.org/fr/docs/Web/API/Fetch_API/Using_Fetch <br>
+https://fr.reactjs.org/docs/components-and-props.html <br>
+https://openclassrooms.com/fr/courses/4902061-developpez-une-application-mobile-react-native/4915721-manipulez-le-state <br>
 https://www.npmjs.com/package/...	<br>
 https://www.youtube.com/watch?v=nF9g1825mwk	<br>
 https://www.youtube.com/watch?v=76tKpVbjhu8	<br>
