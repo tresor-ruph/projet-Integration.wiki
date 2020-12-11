@@ -31,7 +31,7 @@ https://www.youtube.com/watch?v=tvAgdXMVx9s	<br>
 Notifications:                                  <br>
 https://www.youtube.com/watch?v=Kn14Xu3l-6w&t   <br>
 https://docs.expo.io/push-notifications/overview/ <br>
-Notations + log in/sign in:
+Notations + log in/sign in: <br>
 https://reactnativeelements.com/docs/rating <br>
 https://www.youtube.com/watch?v=vjf774RKrLc&t=1554s <br>
 https://reactnativeelements.com/docs/overlay <br>
