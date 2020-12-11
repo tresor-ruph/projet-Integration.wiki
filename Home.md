@@ -1,4 +1,4 @@
-Liste des pages à remplir/améliorer sur ce wiki (faites le bordel !!!!)
+Liste des pages à remplir/améliorer sur ce wiki
 
 - [ ] Point d'améliorations
 - [ ] Bilan
