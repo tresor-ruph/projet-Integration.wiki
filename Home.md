@@ -15,4 +15,4 @@ Liste des pages à remplir/améliorer sur ce wiki
 - [ ] [Références](https://github.com/tresor-ruph/projet-Integration/wiki/R%C3%A9f%C3%A9rences)
 
 ### Lien de téléchargement de notre application ici
-### [Site vitrine]()
+### [Site vitrine](https://helprecover-8.herokuapp.com/)
