@@ -215,7 +215,7 @@ _**rédigé par Perdaens Martin**_
 
 >Les routes pour notification (API):<br>
     - Envoyer le token notification : http://localhost:3000/auth/<br>
-    - Récupérer le nom d'utilisateur et le token : http://localhost:3000/chat/<br>
+    - Récupérer le token notification en fonction de l'id : http://localhost:3000/recupToken/<br>
 
 >Critère de validation:<br>
     -Cette user story est valider si les utilisateurs peuvent recevoir des notifiactions quand ils recoivent une message d'une conversation avec les 
