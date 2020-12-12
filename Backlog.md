@@ -1,10 +1,20 @@
+<details>
+<summary>How do I dropdown?</summary>
+<br>
+This is how you dropdown.
+</details>
+
+
 ### <u>Différentes user stories détaillées</u>
 
 
-### US1-En tant qu'utilisateur je veux pouvoir m'inscrire sur la plateforme grâce à mes informations. Voici les détails de ce que je veux :
+### US1- En tant qu'utilisateur, je veux pouvoir m'inscrire sur la plateforme grâce à mes informations. Voici les détails de ce que je veux :
 
 
 _**Rédigée par Fantuzzi Sébastien**_<br>
+<details>
+<summary>Détails</summary>
+<br>
     -Un bouton “Inscrivez-vous” est affiché au milieu et, lorsqu’on clique dessus, disparaît et affiche à sa place les zones de textes nécessaires à l’écriture des différentes infos et un bouton “s'inscrire”.<br>
     -Les informations nécessaires seront le nom, prénom, date de naissance, adresse mail et adresse.<br>
     -Le mot de passe doit avoir minimum 8 caractères dont au moins une minuscule, une majuscule et un chiffre.<br>
@@ -36,12 +46,17 @@ Force du mot de passe et mot de passe visible : <br>
 ![passmeter vert-mdp visible](https://user-images.githubusercontent.com/56149268/98920268-32dbdf80-24d0-11eb-9770-86285d82198b.jpg)<br>
 Page d'inscription réussie : <br>
 ![succes](https://user-images.githubusercontent.com/56149268/100998453-d5313500-355b-11eb-80c5-656e62cfd0d0.jpg)<br>
+</details>
 
 
 
-### US2-Me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
+### US2- En tant que utilisateur, j'aimerais pouvoir me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
 _**rédigé par Joachim, Sébastien et Martin**_
+
+<details>
+<summary>Détails</summary>
+<br>
 
 >Description :<br>
     Je veux une page avec une zone "mail" et une zone "mot de passe". Et donc, en inscrivant mon adresse mail et mon mot de passe, je veux pouvoir me connecter à mon compte.
@@ -50,12 +65,15 @@ _**rédigé par Joachim, Sébastien et Martin**_
     Cette user story est terminer lorsque:<br> 
     -L'utilisateur peut s'inscrire et que ces informations soient enregistrer dans la base de données.<br>
     - L'utilisateur peut se connecter en rentrant ces informations de login et accéder à l'espace demande.<br>
+</details>
 
-
-### US3- En tant qu'utilisateur confiné, Je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
+### US3- En tant que utilisateur, j'aimerais je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
 
 _**rédigé par Degives Florian**_
 
+<details>
+<summary>Détails</summary>
+<br>
 >Description :<br>
 Une interface dans laquelle s’ajoute des offres de services quelconques proposés par des personnes bénévoles fournissant leurs disponibilités sera disponible pour les personnes ayant besoin d’un service.<br>
 Ces services peuvent être de tout type : besoin de quelqu’un pour aller faire ses courses, pour aller nettoyer son linge aux endroits prévus, aller chercher des médicaments à la pharmacie, etc...<br>
@@ -64,11 +82,15 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 
 >Critère de validation:<br>
     Cette user story est considérée comme terminée si l’utilisateur parvient à faire une demande de service.
+</details>
 
-### US4-Avoir accès aux demandes d'aide des autres afin de voir si je peux les réaliser
+### US4- En tant que utilisateur, j'aimerais avoir accès aux demandes d'aide des autres afin de voir si je peux les réaliser
 
 _**rédigé par Bouquoyoue Bilel**_
 
+<details>
+<summary>Détails</summary>
+<br>
 >Description :<br>
     En tant qu'utilisateur, je souhaite pouvoir consulter toutes les demandes de services disponibles afin d'aider ces personnes. Je veux pouvoir trier ces demandes en fonction de leur type (Faire les courses, emmener une personne quelque part, etc...). Le catalogue doit afficher une liste avec le type de la demande, l'identité du demandeur (on pourra cliquer sur la photo de la personne afin d'être redirigé vers son profil)(voir US 6). Toute ces informations sont stockées dans la table Demande de la base de données. Un bouton 'Mes demandes' est disponible afin d'être redirigé vers une page permettant de gérer ses propres demandes (voir US 24). Un message d'erreur doit être affiché si la base de données ne renvoi rien ('Service error').<br>
 
@@ -89,10 +111,15 @@ Filtre:<br>
 ![unknown](https://user-images.githubusercontent.com/56070747/98916001-ef32a700-24ca-11eb-888e-f2d21b469256.png)<br>
 Demande :<br>
 ![unknown (1)](https://user-images.githubusercontent.com/56070747/98916340-58b2b580-24cb-11eb-9fcd-038d02d1b2a6.png)<br>
+</details>
 
-### US5- En tant qu'utilisateur j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
+### US5- En tant qu'utilisateur, j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
 
 **rédigé par Tekadam Tresor**
+
+<details>
+<summary>Détails</summary>
+<br>
 >**_Description :<br><br>_**
     - L'utilisateur peut accéder au salon de discussion de 2 manières. Soit depuis un Button "chat" se trouvant sur l'annonce de la personne a contacter (user story 1) ou en cliquant sur l'icône  de messagerie se trouvant sur le contact du concerné depuis le répertoire(user story 8).<br>
     - Dans le salon de discussion l'utilisateur doit pouvoir saisir son message depuis une zone de texte et chaque message  à une taille max de 200 caractères<br>
@@ -128,12 +155,16 @@ Cette user story est considéré comme terminé si :<br>
     - L'utilisateur peut voir les 20 derniers messages de la discussion<br>
     -L'utilisateur reçois le message "service non disponible" écris en rouge en cas d'erreur de connexion<br>
     - Le design du chat est similaire a celle de l'image en dessus<br>
+</details>
 
 
-
-### US6-Avoir accès à mes informations afin de les modifier ou simplement  les consulter
+### US6- En tant qu'utilisateur, j'aimerais avoir accès à mes informations afin de les modifier ou simplement  les consulter
 
 _**rédigé par Patrick Tchoupe**_
+
+<details>
+<summary>Détails</summary>
+<br>
 
 ><u>Description</u> :<br><br>
     - L'utilisateur accède à ses informations personnelles en cliquant sur le bouton Profil.<br>
@@ -162,10 +193,15 @@ _**rédigé par Patrick Tchoupe**_
     ✅ L'utilisateur pourra modifier ses informations.<br>
     ✅ L'utilisateur pourra enregistrer les modifications ou les annuler.<br>
 
+</details>
 
-### US7-- Réinitialiser mon mot de passe 
+### US7- En tant que utilisateur, j'aimerais pouvoir réinitialiser mon mot de passe en cas de perte du précédent. 
 
 _**rédigé par Degives Florian**_
+
+<details>
+<summary>Détails</summary>
+<br>
 
 >Description :<br>
     En tant qu'utilisateur, je souhaite pouvoir réinitialiser mon mot de passe car j'ai oublié celui-ci et je souhaite avoir de nouveau accès à mon compte Help-Recover.
@@ -201,12 +237,15 @@ Les routes pour reinitmdp (API):
 Lien avec d'autres user stories : <br>
      - US1 : Les données "Reponse secrète","QuestionValue" ainsi que l'adresse mail sont envoyés dans une table Repsec via le formulaire de sign-in.<br>
      - US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
+</details>
 
-
-### US8-Recevoir des notifications de l'application afin de rester au courant des activités de celle ci
+### US8- En tant que utilisateur, j'aimerais pouvoir recevoir des notifications de l'application afin de rester au courant des activités de celle ci
 
 _**rédigé par Perdaens Martin**_
 
+<details>
+<summary>Détails</summary>
+<br>
 
 >Description :<br>
     -En tant que personnes rendant un service, j’aimerais envoyer une notification pour avertir la personne demandant de l’aide qu'il a reçu un message de moi.<br>
@@ -224,15 +263,15 @@ _**rédigé par Perdaens Martin**_
 >Lien avec d'autres user stories : <br>
      - US1 : Pouvoir stocké le token expo push notification lors de l'inscription dans la table utilisateur.<br>
      - US5 : Pouvoir récupérer le message qu'il envoie dans le tchat et l'envoyé à la personne cibler via la notification
+</details>
 
-
-US9-Discuter par appel vidéo.<br>
-US10- Avoir un historique de mes demandes.<br>
-
-
-### US10-Notation des utilisateurs
+### US10- En tant que utilisateur, j'aimerais noter des utilisateurs
 
 _**rédigé par joachim sanglier**_
+
+<details>
+<summary>Détails</summary>
+<br>
 
 En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répondu à ma demande de service ainsi que de laisser un commentaire afin d'orienter les autres utilisateurs.
 >Description :<br>
@@ -247,27 +286,31 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 <br>
 -l'utilisateur n'aura pas la possibilité de noter des utilisateurs qui n'ont pas répondu à sa demande de services,<br>
 -l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,<br>
-### US11-Supprimer une demande de service saisie.
-### US-11 Supprimer un contacts
+</details>
+
+### US9- Pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
+### US10- Avoir un historique de mes demandes.<br>
+### US11- Supprimer une demande de service saisie.
+### US11- Supprimer un contacts
 ### US12- Avoir accès au profil d'un utilisateur qui fait une demande.
-### US15 - Discussion appel vidéo et audio
+### US15- Discussion appel vidéo et audio
 ### US15.1 Discussion video
 ### US15.2 Discussion audio uniquement
 ### US15.3 recevoir les appels si l'app est en arrière plan
 ### US15.4 ajout ringstone
 ### US16- Historique de demande
-### US18.1 : Affichage question secrète après test email
+### US18.1 Affichage question secrète après test email
 ### US18.2- Récupération de mot de passe
 ### US18.3- Chiffrement mot de passe
-### US19-creer des groupes
-### US-20-suprimer un groupe
-### US21- ajouter un membre au group
-### US22- quitter le group
-### US23-retirer un membre du group
+### US19- Creer des groupes
+### US20- Suprimer un groupe
+### US21- Ajouter un membre au group
+### US22- Quitter le group
+### US23- Retirer un membre du group
 ### US24- Gerer ses demandes
-### US25-Consulter le profil de l'utilisateur qui fait une demande
-### US 26-Recevoir un email de confirmation pr valider l'inscription
-### US27-L'utilisateur doit pouvoir supprimer son compte
+### US25- Consulter le profil de l'utilisateur qui fait une demande
+### US26- Recevoir un email de confirmation pr valider l'inscription
+### US27- L'utilisateur doit pouvoir supprimer son compte
 
 ### <u>Contraintes du projet</u>
 
