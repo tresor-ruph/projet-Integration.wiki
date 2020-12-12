@@ -258,7 +258,7 @@ _**rédigé par Perdaens Martin**_
      - US5 : Pouvoir récupérer le message qu'il envoie dans le tchat et l'envoyé à la personne cibler via la notification
 </details>
 
-### US10- En tant que utilisateur, j'aimerais noter des utilisateurs
+### US9- En tant que utilisateur, j'aimerais noter des utilisateurs
 
 _**rédigé par joachim sanglier**_
 
@@ -281,29 +281,21 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 -l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,<br>
 </details>
 
-### US9- Pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
-### US10- Avoir un historique de mes demandes.<br>
-### US11- Supprimer une demande de service saisie.
-### US11- Supprimer un contacts
-### US12- Avoir accès au profil d'un utilisateur qui fait une demande.
-### US15- Discussion appel vidéo et audio
-### US15.1 Discussion video
-### US15.2 Discussion audio uniquement
-### US15.3 recevoir les appels si l'app est en arrière plan
-### US15.4 ajout ringstone
-### US16- Historique de demande
-### US18.1 Affichage question secrète après test email
-### US18.2- Récupération de mot de passe
-### US18.3- Chiffrement mot de passe
-### US19- Creer des groupes
-### US20- Suprimer un groupe
-### US21- Ajouter un membre au group
-### US22- Quitter le group
-### US23- Retirer un membre du group
-### US24- Gerer ses demandes
-### US25- Consulter le profil de l'utilisateur qui fait une demande
-### US26- Recevoir un email de confirmation pr valider l'inscription
-### US27- L'utilisateur doit pouvoir supprimer son compte
+### US10- Pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
+### US11- Avoir un historique de mes demandes.<br>
+### US12- Supprimer une demande de service saisie.
+### US13- Supprimer un contacts
+### US14- Discussion appel vidéo et audio
+### US15- Historique de demande
+### US16- Créer des groupes
+### US17- Supprimer un groupe
+### US18- Ajouter un membre au groupe
+### US19- Quitter le groupe
+### US20- Retirer un membre du groupe
+### US21- Gérer ses demandes
+### US22- Consulter le profil de l'utilisateur qui fait une demande
+### US23- Recevoir un email de confirmation pour valider l'inscription
+### US24- L'utilisateur doit pouvoir supprimer son compte
 
 ### <u>Contraintes du projet</u>
 
