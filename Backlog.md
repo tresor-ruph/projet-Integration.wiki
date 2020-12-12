@@ -41,6 +41,7 @@ Page d'inscription réussie : <br>
 ![succes](https://user-images.githubusercontent.com/56149268/100998453-d5313500-355b-11eb-80c5-656e62cfd0d0.jpg)<br>
 </details>
 
+***
 
 
 ### US2- En tant que utilisateur, j'aimerais pouvoir me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
@@ -60,6 +61,8 @@ _**rédigé par Joachim, Sébastien et Martin**_
     - L'utilisateur peut se connecter en rentrant ces informations de login et accéder à l'espace demande.<br>
 </details>
 
+***
+
 ### US3- En tant que utilisateur, j'aimerais je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
 
 _**rédigé par Degives Florian**_
@@ -76,6 +79,8 @@ Ce service est ici expliqué dans le cas d’une personne en quarantaine, mais p
 >Critère de validation:<br>
     Cette user story est considérée comme terminée si l’utilisateur parvient à faire une demande de service.
 </details>
+
+***
 
 ### US4- En tant que utilisateur, j'aimerais avoir accès aux demandes d'aide des autres afin de voir si je peux les réaliser
 
@@ -105,6 +110,8 @@ Filtre:<br>
 Demande :<br>
 ![unknown (1)](https://user-images.githubusercontent.com/56070747/98916340-58b2b580-24cb-11eb-9fcd-038d02d1b2a6.png)<br>
 </details>
+
+***
 
 ### US5- En tant qu'utilisateur, j'aimerais Discuter soit avec un autre utilisateur lorsque je vois sa demande afin de s'accorder sur les modalités du service dont il a besoin ou avec des amis/familles afin de rester en contact avec ceux-ci.
 
@@ -150,6 +157,7 @@ Cette user story est considéré comme terminé si :<br>
     - Le design du chat est similaire a celle de l'image en dessus<br>
 </details>
 
+***
 
 ### US6- En tant qu'utilisateur, j'aimerais avoir accès à mes informations afin de les modifier ou simplement  les consulter
 
@@ -187,6 +195,8 @@ _**rédigé par Patrick Tchoupe**_
     ✅ L'utilisateur pourra enregistrer les modifications ou les annuler.<br>
 
 </details>
+
+***
 
 ### US7- En tant que utilisateur, j'aimerais pouvoir réinitialiser mon mot de passe en cas de perte du précédent. 
 
@@ -232,6 +242,8 @@ Lien avec d'autres user stories : <br>
      - US2 : L'utilisateur ayant oublié son mot de passe doit passer par le formulaire de login pour cliquer sur "mot de passe oublié".
 </details>
 
+***
+
 ### US8- En tant que utilisateur, j'aimerais pouvoir recevoir des notifications de l'application afin de rester au courant des activités de celle ci
 
 _**rédigé par Perdaens Martin**_
@@ -258,6 +270,8 @@ _**rédigé par Perdaens Martin**_
      - US5 : Pouvoir récupérer le message qu'il envoie dans le tchat et l'envoyé à la personne cibler via la notification
 </details>
 
+***
+
 ### US9- En tant que utilisateur, j'aimerais noter des utilisateurs
 
 _**rédigé par joachim sanglier**_
@@ -280,6 +294,8 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 -l'utilisateur n'aura pas la possibilité de noter des utilisateurs qui n'ont pas répondu à sa demande de services,<br>
 -l'utilisateur pourra laisser un commentaire mais celui-ci est optionnel,<br>
 </details>
+
+***
 
 ### US10- Pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
 ### US11- Avoir un historique de mes demandes.<br>
