@@ -46,20 +46,6 @@ Page d'inscription réussie : <br>
 
 ### US2- En tant que utilisateur, j'aimerais pouvoir me connecter à la plateforme grâce à mes identifiants afin de profiter des fonctionnalités de celle-ci.
 
-_**rédigé par Joachim, Sébastien et Martin**_
-
-<details>
-<summary>Détails</summary>
-<br>
-
->Description :<br>
-    Je veux une page avec une zone "mail" et une zone "mot de passe". Et donc, en inscrivant mon adresse mail et mon mot de passe, je veux pouvoir me connecter à mon compte.
-
->Critère de validation:<br>
-    Cette user story est terminer lorsque:<br> 
-    -L'utilisateur peut s'inscrire et que ces informations soient enregistrer dans la base de données.<br>
-    - L'utilisateur peut se connecter en rentrant ces informations de login et accéder à l'espace demande.<br>
-</details>
 
 ***
 
@@ -299,11 +285,12 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 
 ### US10- Pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
 ### US11- Avoir un historique de mes demandes.<br>
+### US12- Avoir répertoire pour contacter facilement mes proches
 ### US12- Supprimer une demande de service saisie.
-### US13- Supprimer un contacts
-### US14- Discussion appel vidéo et audio
+### US13- Ajouter un contact dans le répertoire
+### US14- Supprimer un contact du répertoire
 ### US15- Historique de demande
-### US16- Créer des groupes
+### US16- Créer des groupes de discussion
 ### US17- Supprimer un groupe
 ### US18- Ajouter un membre au groupe
 ### US19- Quitter le groupe
@@ -312,6 +299,8 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 ### US22- Consulter le profil de l'utilisateur qui fait une demande
 ### US23- Recevoir un email de confirmation pour valider l'inscription
 ### US24- L'utilisateur doit pouvoir supprimer son compte
+### us25- consulter les membres du group
+
 
 ### <u>Contraintes du projet</u>
 
