@@ -300,7 +300,7 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 ### US22- Consulter le profil de l'utilisateur qui fait une demande
 ### US23- Recevoir un email de confirmation pour valider l'inscription
 ### US24- L'utilisateur doit pouvoir supprimer son compte
-### us25- consulter les membres du group
+### US25- consulter les membres du group
 
 
 ### <u>Contraintes du projet</u>
