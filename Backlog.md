@@ -288,10 +288,9 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 ### US10- Pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
 ### US11- Avoir un historique de mes demandes.<br>
 ### US12- Avoir répertoire pour contacter facilement mes proches
-### US12- Supprimer une demande de service saisie.
 ### US13- Ajouter un contact dans le répertoire
 ### US14- Supprimer un contact du répertoire
-### US15- Historique de demande
+### US15- Historique de demandes
 ### US16- Créer des groupes de discussion
 ### US17- Supprimer un groupe
 ### US18- Ajouter un membre au groupe
