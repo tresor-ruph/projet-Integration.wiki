@@ -1,27 +1,29 @@
-# Points d'amélioration
+# Points d'améliorations
 
-* possibilité de recevoir des appels si l'app est en arrière plan ou si hors du screen d'appel
-* Ajout d'une sonnerie pour les appel
+* Possibilité de recevoir des appels si l'app est en arrière-plan ou si hors du screen d'appel
+* Ajout d'une sonnerie pour les appels
 * Appel de groupe
-* garder l'historique des appel manque
+* Garder l'historique des appels manqués
 * Partager des images dans le salon de discussion
 * Supprimer un message du salon de discussion
-* supprimer les conversation récentes
-* Le design de l'app
+* Supprimer les conversations récentes
+* Dater les demandes de services effectuées
+* Trier les demandes en fonction de sa localisation courante.
+* Pagination dans l'affichage des demandes saisies.
 
 
-# Bugs a corriger
-* l'utilisateur a souvent besoin d'actualiser l'application avant de recevoir l'appel
+# Bugs à corriger
+* L'utilisateur a souvent besoin d'actualiser l'application avant de recevoir l'appel
 * Le Channel de discussion créé entre 2 utilisateurs doit être supprimé avant de passer les appels à nouveau.
-* l'app ne peut pas accéder à la galerie (problème de permission)
-* les notations 
+* L'app ne peut pas accéder à la galerie (problème de permission)
+* Les notations 
 * L'onglet mes demandes
 
 
 # Taches les plus difficiles 
 
-* Voip( configuration du webrtc et des serveur stun et turn)
-* messagerie (A été particulièrement difficile étant donne que on devais gérer les discussions de group et individuel)
+* Voip ( configuration du webrtc et des serveur stun et turn)
+* Messagerie (A été particulièrement difficile étant donne que on devais gérer les discussions de group et individuel)
 
 
 
