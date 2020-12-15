@@ -22,8 +22,8 @@
 
 # Taches les plus difficiles 
 
-* Voip ( configuration du webrtc et des serveur stun et turn)
-* Messagerie (A été particulièrement difficile étant donne que on devais gérer les discussions de group et individuel)
+* Voip ( configuration du webrtc et des serveurs stun et turn)
+* Messagerie (a été particulièrement difficile étant donné puisqu'on devait implémenter les discussions de groupe et individuelles)
 
 
 
