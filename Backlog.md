@@ -285,22 +285,24 @@ En tant qu'utilisateur, je souhaite pouvoir noter les utilisateurs ayant répond
 
 ***
 
-### US10- Pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
-### US11- Avoir un historique de mes demandes.<br>
-### US12- Avoir répertoire pour contacter facilement mes proches
-### US13- Ajouter un contact dans le répertoire
-### US14- Supprimer un contact du répertoire
-### US15- Historique de demandes
-### US16- Créer des groupes de discussion
-### US17- Supprimer un groupe
-### US18- Ajouter un membre au groupe
-### US19- Quitter le groupe
-### US20- Retirer un membre du groupe
-### US21- Gérer ses demandes
-### US22- Consulter le profil de l'utilisateur qui fait une demande
-### US23- Recevoir un email de confirmation pour valider l'inscription
-### US24- L'utilisateur doit pouvoir supprimer son compte
-### US25- consulter les membres du group
+### US10- En tant que utilisateur, j'aimerais pouvoir discuter par appel vidéo avec un autre utilisateur.<br>
+### US11- En tant que utilisateur, j'aimerais avoir un historique de mes demandes.<br>
+### US12- En tant que utilisateur, j'aimerais avoir un répertoire pour contacter facilement mes proches
+### US13- En tant que utilisateur, j'aimerais ajouter un contact dans le répertoire
+### US14- En tant que utilisateur, j'aimerais supprimer un contact du répertoire
+### US15- En tant que utilisateur, j'aimerais avoir un historique de demandes
+### US16- En tant que utilisateur, j'aimerais créer des groupes de discussion
+### US17- En tant que utilisateur, j'aimerais supprimer un groupe
+### US18- En tant que utilisateur, j'aimerais ajouter un membre au groupe
+### US19- En tant que utilisateur, j'aimerais quitter le groupe
+### US20- En tant que utilisateur, j'aimerais retirer un membre du groupe
+### US21- En tant que utilisateur, j'aimerais gérer mes demandes
+### US22- En tant que utilisateur, j'aimerais pouvoir consulter le profil de l'utilisateur qui fait une demande
+### US23- En tant que utilisateur, j'aimerais recevoir un email de confirmation pour valider l'inscription
+### US24- En tant que utilisateur, j'aimerais l'utilisateur doit pouvoir supprimer son compte
+### US25- En tant que utilisateur, j'aimerais consulter les membres du groupe
+### US26- En tant que utilisateur, j'aimerais pouvoir signaler un utilisateur
+### US27- En tant que administrateur de l'application, j'aimerais pouvoir traiter les signalements faits par les utilisateurs.
 
 
 ### <u>Contraintes du projet</u>
