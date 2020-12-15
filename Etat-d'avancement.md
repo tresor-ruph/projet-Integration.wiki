@@ -46,7 +46,7 @@
 ## Sprint review 2: (15/10/2020)
 
 * **Product owner** : Patrick Tchoupe
-* **Scrum master** : Undefined
+* **Scrum master** : Bilel Bouquoyoue
 
     Justification des choix technologiques<br>
     Mise à jour du trello et clockify<br>
@@ -82,7 +82,7 @@
 ## Sprint review 3: (29/10/2020)
 
 * **Product owner** Patrick Tchoupe
-* **Scrum master**  Undefined
+* **Scrum master**  Bilel Bouquoyoue
 
 
     Présentation de l’état d’avancement de nos user stories.
