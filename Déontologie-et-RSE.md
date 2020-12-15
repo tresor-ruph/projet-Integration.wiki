@@ -22,3 +22,5 @@ En effet, le but de notre projet est la création d'une application permettant d
 
 Ci-dessous le score d'accessibilité de notre site, réalisé avec l'outils LigthHouse de google:
     <img width="628" alt="RSE" src="https://user-images.githubusercontent.com/37470814/102226456-b1b9a300-3ee8-11eb-96fb-a8a1af963de7.PNG">
+
+Les autres éléments de l'analyse de notre site est disponible [ici](http://helpcover-lighthouse.surge.sh/)
