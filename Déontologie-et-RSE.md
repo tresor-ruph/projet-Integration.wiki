@@ -1,4 +1,4 @@
-## Responsabilité sociétale de notre projet 
+## ODD à laquelle répond notre projet
 Notre projet est en rapport avec l'objectif n°10 des objectifs de développement durable, à savoir l'objectif "Inégalité réduites". <br>
 En effet, le but de notre projet est la création d'une application permettant de mettre en contact des personnes, afin qu'ils s'entraident entre-elles. Ainsi, des personnes âgées ou à mobilité réduite pourraient recevoir de l'aide pour, par exemple, aller d'un endroit à un autre.
 
