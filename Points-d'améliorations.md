@@ -10,13 +10,12 @@
 * Dater les demandes de services effectuées
 * Trier les demandes en fonction de sa localisation courante.
 * Pagination dans l'affichage des demandes saisies.
-
+* Notifications au sein de l'application 
 
 # Bugs à corriger
 * L'utilisateur a souvent besoin d'actualiser l'application avant de recevoir l'appel
 * Le Channel de discussion créé entre 2 utilisateurs doit être supprimé avant de passer les appels à nouveau.
-* Les notations 
-* L'onglet mes demandes
+
 
 
 # Taches les plus difficiles 
