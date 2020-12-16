@@ -10,7 +10,7 @@ Ensuite vous remarquerez que nous avons structurés notre code en deux principal
 
 Vous devez tout d'abord vous rendre dans le dossier server pour l'installation des librairies nécessaires au bon fonctionnement du serveur, pour cela il faut éxecuter la commande 
 ```javascript
-npm install.
+npm install
 ```
 
 <br>
@@ -21,11 +21,16 @@ nodemon ou node server.js
 ```
 
 Une fois cela fait, vous pouvez passer à l’exécution du front end.<br>
-Rendez vous dans le dossier App. Saississez aussi npm install en ligne de commande pour installer les différentes dépendances de notre frontend.
 
-Pour lancer l'application sur android(device ou émulateur), saississez 
+Rendez vous dans le dossier App. Saisissez la commande suivante pour installer les différentes dépendances de notre frontend.
+
 ```javascript
-npx react-native run-android.
+npm install
+```
+
+Pour lancer l'application sur android(device ou émulateur), si tout est correctement [configuré](https://reactnative.dev/docs/environment-setup) saisissez la commande : 
+```javascript
+npm run-android
 ```
 
 
