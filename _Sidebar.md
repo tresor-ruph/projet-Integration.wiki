@@ -18,8 +18,6 @@ _________
 _________
 [Documentation API](https://github.com/tresor-ruph/projet-Integration/wiki/documentation-API)
 _________
-[Evaluation](https://github.com/tresor-ruph/projet-Integration/wiki/Evaluation)
-_________
 [Gestion de projet](https://github.com/tresor-ruph/projet-Integration/wiki/Gestion-de-projet-avanc%C3%A9e)
 _________
 [Liens utiles](https://github.com/tresor-ruph/projet-Integration/wiki/Liens-utiles)
