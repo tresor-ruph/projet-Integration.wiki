@@ -12,7 +12,7 @@
     Les discussions écrites se faisaient au sein du groupe de discussion Messenger et les réunions se tenaient sur Teams.
 
 ### Détails sur déploiement continu
-Le déploiement continu a été faites pour le site vitrine et le serveur node js a l'aide de heroku. A chaque commit sur la branche master, l'app est automatiquement déployé
+Le déploiement continu a été fait pour le site vitrine et le serveur node js a l'aide de heroku. A chaque commit sur la branche master, le site et la configuration du serveur sont automatiquement déployés.
 
 ![Capture d’écran (136)](https://user-images.githubusercontent.com/52448401/102416230-ba4dce80-3ff9-11eb-95d4-9e32efebb844.png)
 ![Capture d’écran (134)](https://user-images.githubusercontent.com/52448401/102416696-9c349e00-3ffa-11eb-8c65-f5bbade8773d.png)
