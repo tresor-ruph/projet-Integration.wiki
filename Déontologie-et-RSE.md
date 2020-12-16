@@ -11,7 +11,7 @@ En effet, le but de notre projet est la création d'une application permettant d
     * Des boutons larges pour plus de visibilité.
     * Des couleurs de fond sobres.
 
-* Pour le site vitrine
+* Pour le [Site vitrine](https://helprecover-8.herokuapp.com/)
 
     Nous avons développé un site accessible à un large public, nous avons notamment implémenté :
     * Navigation par tabulation 
