@@ -49,7 +49,7 @@ Page d'inscription réussie : <br>
 
 ***
 
-### US3- En tant que utilisateur, j'aimerais je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
+### US3- En tant que utilisateur, je souhaite pouvoir saisir une demande de service sur la plateforme afin de bénéficier d'une éventuelle aide et respecter mon confinement.
 
 _**rédigé par Degives Florian**_
 
