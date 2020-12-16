@@ -7,7 +7,7 @@ ___
 
 ### Formatage
 
-Pour le formatage de notre code, nous avons utiisé [Prettier](https://prettier.io/)
+Pour le formatage de notre code, nous avons utilisé [Prettier](https://prettier.io/)
 
 ___
 
