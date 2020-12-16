@@ -24,6 +24,8 @@ _________
 _________
 [Liens utiles](https://github.com/tresor-ruph/projet-Integration/wiki/Liens-utiles)
 _________
+[Manuel d'installation](https://github.com/tresor-ruph/projet-Integration/wiki/Manuel-d'installation)
+_________
 [Métriques](https://github.com/tresor-ruph/projet-Integration/wiki/M%C3%A9triques)
 _________
 [Points d'améliorations](https://github.com/tresor-ruph/projet-Integration/wiki/Points-d'am%C3%A9liorations)
