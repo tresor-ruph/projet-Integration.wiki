@@ -7,7 +7,7 @@ L'utilisateur a la possibilité de changer une partie de ses informations person
 <br>
 "Droit à l'effacement" : <br>
 
-L'utilisateur a la possibilité de supprimer son compte, ses données seront ensuite supprimées après un délai de 30 jours. <br>
+L'utilisateur a la possibilité de supprimer son compte, ses données seront ensuite supprimées de notre base de données après un délai de 30 jours. <br>
 <br>
 <br>
 Bien entendu, si ce projet continue par après et entre dans un cadre commercial ou professionnel, il devra respecter toutes les règles en vigueur. <br>
