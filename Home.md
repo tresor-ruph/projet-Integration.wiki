@@ -26,7 +26,7 @@
 
 4.3 [Lien vers documentation de l'API](https://app.swaggerhub.com/apis-docs/tresor-ruph/Helprecover-API/1.0.0)
 
-4.8 [Explications de ce qui a été réalisé pour la configuration serveur]()
+4.8 [Explications de ce qui a été réalisé pour la configuration serveur](https://github.com/tresor-ruph/projet-Integration/wiki/Bonnes-pratiques)
 
 ~~5.6 (optionnel car passe en bonus) Outils de mesure de métriques mis en place~~
 
