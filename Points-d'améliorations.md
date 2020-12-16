@@ -15,7 +15,6 @@
 # Bugs à corriger
 * L'utilisateur a souvent besoin d'actualiser l'application avant de recevoir l'appel
 * Le Channel de discussion créé entre 2 utilisateurs doit être supprimé avant de passer les appels à nouveau.
-* L'app ne peut pas accéder à la galerie (problème de permission)
 * Les notations 
 * L'onglet mes demandes
 
